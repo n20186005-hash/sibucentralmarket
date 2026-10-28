@@ -1,0 +1,106 @@
+---
+import { UI } from '@/i18n/ui';
+import { type Locale, localePath } from '@/i18n/config';
+import { TOPIC_IDS, TOPIC_SLUGS, TOPICS, type TopicContent, type TopicId } from '@/i18n/topics';
+import { buildTopicSchemas } from '@/lib/schema';
+
+interface Props {
+  locale: Locale;
+  topicId: TopicId;
+  content: TopicContent;
+}
+
+const { locale, topicId, content } = Astro.props;
+const path = Astro.url.pathname;
+const schemas = buildTopicSchemas(locale, path, content);
+
+const homeLabel: Record<Locale, string> = {
+  ms: 'Utama',
+  en: 'Home',
+  zh: '首页',
+};
+const relatedLabel: Record<Locale, string> = {
+  ms: 'Panduan lain',
+  en: 'More guides',
+  zh: '更多指南',
+};
+const updatedLabel: Record<Locale, string> = {
+  ms: 'Dikemas kini',
+  en: 'Updated',
+  zh: '更新于',
+};
+
+const otherTopics = TOPIC_IDS.filter((id) => id !== topicId);
+---
+
+{schemas.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}
+
+<article class="topic-page">
+  <header class="hero">
+    <div class="hero-text container">
+      <p class="section-eyebrow">{content.kicker}</p>
+      <h1>{content.h1}</h1>
+      <p class="section-desc">{content.lead}</p>
+      <p class="topic-updated">{updatedLabel[locale]}: {content.updated}</p>
+    </div>
+  </header>
+
+  {
+    content.facts.length > 0 && (
+      <section class="section container">
+        <div class="card-grid facts-grid">
+          {content.facts.map((fact) => (
+            <div class="card">
+              <p class="card-title">{fact.label}</p>
+              <p class="card-text">{fact.value}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    content.blocks.map((block) => (
+      <section class="section container">
+        <h2 class="section-title">{block.heading}</h2>
+        {block.paragraphs?.map((p) => <p class="section-desc">{p}</p>)}
+        {block.bullets && (
+          <ul class="topic-bullets">
+            {block.bullets.map((b) => <li>{b}</li>)}
+          </ul>
+        )}
+        {block.callout && <p class="callout">{block.callout}</p>}
+      </section>
+    ))
+  }
+
+  <section class="section container">
+    <h2 class="section-title">{UI[locale].faq.title}</h2>
+    <div class="faq">
+      {
+        content.faqs.map((f) => (
+          <details class="faq-item">
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section container">
+    <h2 class="section-title">{relatedLabel[locale]}</h2>
+    <div class="card-grid">
+      {
+        otherTopics.map((id) => (
+          <a class="card topic-link" href={localePath(locale, `/${TOPIC_SLUGS[id]}`)}>
+            <p class="card-title">{TOPICS[id][locale].h1}</p>
+            <p class="card-text">{TOPICS[id][locale].lead}</p>
+          </a>
+        ))
+      }
+    </div>
+    <p class="topic-back"><a href={localePath(locale, '/')}>{homeLabel} →</a></p>
+  </section>
+</article>

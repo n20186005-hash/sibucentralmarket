@@ -30,7 +30,7 @@ export const SITE = {
     lng: 111.828733,
   },
   ratingValue: 4.2,
-  reviewCount: 10414,
+  reviewCount: 10418,
   priceRange: 'RM',
   openingHours: { opens: '06:00', closes: '18:00' },
   /** Google Maps 分享链接（GBP / 在地 SEO） */

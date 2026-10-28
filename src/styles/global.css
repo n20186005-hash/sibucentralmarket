@@ -100,3 +100,16 @@
 }
 
 .header-row{padding-top:8px;padding-bottom:8px;}.desktop-navigation{overflow-x:auto;min-width:0;}.desktop-navigation a{white-space:nowrap;}@media(max-width:420px){.header-row{gap:8px;}.header-row>a img{width:100px;height:auto;}}
+
+@layer components {
+  .card-grid { @apply grid gap-4 md:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3; }
+  .card-title { @apply font-semibold text-rajang-900; }
+  .card-text { @apply text-sm text-rajang-700 leading-relaxed; }
+  .topic-link { @apply block p-5 transition hover:shadow-lg hover:-translate-y-0.5; }
+  .facts-grid { @apply grid-cols-2 md:grid-cols-4; }
+  .topic-bullets { @apply list-disc pl-5 mt-3 space-y-2 text-sm text-rajang-700; }
+  .topic-updated { @apply mt-4 text-xs text-rajang-600; }
+  .topic-back { @apply mt-8 text-sm; }
+  .topic-back a { @apply text-rajang-800 font-medium hover:text-chilli-700; }
+  .topic-links-section { @apply py-16 md:py-20 border-t border-rajang-100; }
+}

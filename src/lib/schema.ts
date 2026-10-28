@@ -53,6 +53,13 @@ export function buildMarketSchema(locale: Locale) {
     telephone: SITE.telephone,
     publicAccess: true,
     touristType: ['Cultural tourist', 'Food traveller', 'Shopper', 'Family visitor', 'Heritage tourist'],
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: SITE.ratingValue,
+      reviewCount: SITE.reviewCount,
+      bestRating: 5,
+      worstRating: 1,
+    },
     sameAs: [SITE.mapsUrl],
   };
 }
@@ -121,4 +128,53 @@ export function buildFaqSchema(locale: Locale) {
       position: idx + 1,
     })),
   };
+}
+
+/** Topic page schemas: WebPage + BreadcrumbList + FAQPage, linked to the market entity. */
+export function buildTopicSchemas(
+  locale: Locale,
+  path: string,
+  content: { h1: string; meta: { title: string; description: string }; faqs: { q: string; a: string }[] }
+) {
+  const home = absoluteUrl(locale);
+  const url = absoluteUrl(locale, path);
+
+  const breadcrumb = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${url}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE.nameByLocale[locale], item: home },
+      { '@type': 'ListItem', position: 2, name: content.h1, item: url },
+    ],
+  };
+
+  const webPage = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${url}#webpage`,
+    url,
+    name: content.meta.title,
+    description: content.meta.description,
+    inLanguage: LOCALE_META[locale].htmlLang,
+    isPartOf: { '@id': `${home}#website` },
+    about: { '@id': `${home}#market` },
+    breadcrumb,
+  };
+
+  const faq = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${url}#faq`,
+    inLanguage: LOCALE_META[locale].htmlLang,
+    isPartOf: { '@id': `${home}#website` },
+    mainEntity: content.faqs.map((f, idx) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+      position: idx + 1,
+    })),
+  };
+
+  return [webPage, breadcrumb, faq];
 }

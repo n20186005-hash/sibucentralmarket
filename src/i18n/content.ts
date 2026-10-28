@@ -310,7 +310,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
   },
   {
     "q": "Adakah jumlah ulasan dikemas kini secara langsung?",
-    "a": "Tidak. 4.2/5 daripada 10,414 ulasan ialah rekod Google Maps pada 2026-10-19. Buka pautan asal untuk angka terkini."
+    "a": "Tidak. 4.2/5 daripada 10,418 ulasan ialah rekod Google Maps pada 2026-10-19. Buka pautan asal untuk angka terkini."
   }
 ],
   },
@@ -556,7 +556,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
   },
   {
     "q": "Is the review count live?",
-    "a": "No. The 4.2/5 rating and 10,414 reviews are a Google Maps snapshot checked on 2026-10-19. Open the original listing for current figures."
+    "a": "No. The 4.2/5 rating and 10,418 reviews are a Google Maps snapshot checked on 2026-10-19. Open the original listing for current figures."
   }
 ],
   },
@@ -802,7 +802,7 @@ export const CONTENT: Record<Locale, LocaleContent> = {
   },
   {
     "q": "评价数是实时的吗？",
-    "a": "不是。4.2/5分与10,414则评价为2026-10-19核对的Google Maps记录，最新数字请查看原地图条目。"
+    "a": "不是。4.2/5分与10,418则评价为2026-10-19核对的Google Maps记录，最新数字请查看原地图条目。"
   }
 ],
   },

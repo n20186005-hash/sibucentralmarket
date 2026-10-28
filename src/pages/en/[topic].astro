@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import TopicPage from '@/components/TopicPage.astro';
+import { type Locale } from '@/i18n/config';
+import { TOPIC_IDS, TOPIC_SLUGS, TOPICS } from '@/i18n/topics';
+
+export const dynamicParams = false;
+
+export function getStaticPaths() {
+  return TOPIC_IDS.map((id) => ({
+    params: { topic: TOPIC_SLUGS[id] },
+    props: { topicId: id, locale: 'en' as Locale },
+  }));
+}
+
+const { topicId, locale } = Astro.props;
+const content = TOPICS[topicId][locale];
+const canonical = `/en/${TOPIC_SLUGS[topicId]}`;
+---
+
+<BaseLayout locale="en" canonical={canonical} title={content.meta.title} description={content.meta.description}>
+  <TopicPage locale="en" topicId={topicId} content={content} />
+</BaseLayout>

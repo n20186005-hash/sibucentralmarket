@@ -1,0 +1,30 @@
+---
+import { type Locale, localePath } from '@/i18n/config';
+import { TOPIC_IDS, TOPIC_SLUGS, TOPICS } from '@/i18n/topics';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const heading: Record<Locale, string> = {
+  ms: 'Panduan Topik',
+  en: 'Topic Guides',
+  zh: '专题指南',
+};
+const items = TOPIC_IDS;
+---
+
+<section class="section container topic-links-section">
+  <h2 class="section-title">{heading[locale]}</h2>
+  <div class="card-grid">
+    {
+      items.map((id) => (
+        <a class="card topic-link" href={localePath(locale, `/${TOPIC_SLUGS[id]}`)}>
+          <p class="card-title">{TOPICS[id][locale].h1}</p>
+          <p class="card-text">{TOPICS[id][locale].lead}</p>
+        </a>
+      ))
+    }
+  </div>
+</section>
