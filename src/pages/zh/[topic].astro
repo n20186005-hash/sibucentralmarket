@@ -15,7 +15,7 @@ export function getStaticPaths() {
 
 const { topicId, locale } = Astro.props;
 const content = TOPICS[topicId][locale];
-const canonical = `/zh/${TOPIC_SLUGS[topicId]}`;
+const canonical = `/${TOPIC_SLUGS[topicId]}/`;
 ---
 
 <BaseLayout locale="zh" canonical={canonical} title={content.meta.title} description={content.meta.description}>

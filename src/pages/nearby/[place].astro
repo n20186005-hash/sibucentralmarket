@@ -1,0 +1,11 @@
+---
+import NearbyPage from '@/components/NearbyPage.astro';
+import { places } from '@/i18n/nearby';
+
+export function getStaticPaths() {
+  return places.map((place) => ({ params: { place: place.slug }, props: { place } }));
+}
+
+const { place } = Astro.props;
+---
+<NearbyPage locale="ms" place={place} />
