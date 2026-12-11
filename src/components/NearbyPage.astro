@@ -1,9 +1,10 @@
 ---
+import { nearbyGuideCopy } from '@/i18n/nearby-copy';
 import { nearbyRatings } from '@/i18n/nearby-ratings';
 import { nearbyFacts } from '@/i18n/nearby-facts';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { LOCALE_META, localePath, type Locale } from '@/i18n/config';
-import { nearbyLabel, nearbyImage, nearbyMap, nearbyPath, nearbySchema, type NearbyPlace } from '@/i18n/nearby';
+import { nearbyLabel, nearbyImage, nearbyMap, nearbyPath, nearbyPreviewImage, nearbySchema, type NearbyPlace } from '@/i18n/nearby';
 
 interface Props {
   locale: Locale;
@@ -17,48 +18,50 @@ const numberLocale = LOCALE_META[locale].numberLocale;
 const name = place.name[locale];
 const experience = place.experience[locale];
 const image = nearbyImage(place);
+const preview = nearbyPreviewImage(place);
 const summary = `${name} · ${nearbyLabel[locale]}`;
 const map = nearbyMap(place);
+const guide = nearbyGuideCopy[locale];
+const access = place.access as keyof typeof guide.transport;
+const approach = guide.transport[access];
+const background = place.background[locale];
+const photoTip = place.photoTip[locale];
+const about = locale === 'zh' ? `${guide.about}${name}` : `${guide.about} ${name}`;
+const mapLabel = locale === 'zh' ? `在 Google 地图查看${name}` : `${guide.map} ${name}`;
 const copy = {
   ms: {
-    facts: 'Maklumat lawatan', location: 'Lokasi', operator: 'Pengurusan',
-    roles: { maintenance: 'Penyelenggaraan', parish: 'Gereja atau keuskupan', visits: 'Urusan lawatan', regulator: 'Pihak berkuasa pengangkutan sungai' },
+    facts: 'Maklumat lawatan', location: 'Lokasi',
     reviewCount: (count: string) => `${count} ulasan`,
     sourceChecked: 'Sumber disemak', via: 'melalui',
-    access: 'Cara ke sini', map: 'Buka peta', reviews: 'Ulasan pelawat', reviewLink: 'Lihat penilaian dan ulasan di Google Maps',
-    source: 'Rujukan lawatan', photo: 'Foto lokasi', archivalPhoto: 'Foto tapak asal', visit: 'Cadangan lawatan', faq: 'Soalan lazim',
+    reviews: 'Ulasan pelawat', reviewLink: 'Lihat penilaian dan ulasan di Google Maps',
+    source: 'Rujukan lawatan', storySource: 'Rujukan sejarah dan lawatan', photo: 'Foto lokasi', archivalPhoto: 'Foto terdahulu', visit: 'Cadangan lawatan', faq: 'Soalan lazim',
     locationQuestion: 'Di manakah lokasi tarikan ini?', reviewQuestion: 'Di manakah saya boleh membaca ulasan?',
     marketQuestion: 'Bagaimanakah saya merancang lawatan dari Pasar Sentral Sibu?',
     marketAnswer: 'Mulakan dengan panduan pasar untuk merancang persinggahan anda, kemudian semak laluan perjalanan ke tarikan ini pada peta.',
-    transport: 'Gunakan pin tarikan ini untuk menetapkan destinasi dari Pasar Sentral Sibu. Semak jarak berjalan kaki atau pilih teksi atau e-hailing untuk perjalanan yang lebih jauh.',
   },
   en: {
-    facts: 'Visitor information', location: 'Location', operator: 'Management',
-    roles: { maintenance: 'Maintenance', parish: 'Church or diocese', visits: 'Visit arrangements', regulator: 'River transport authority' },
+    facts: 'Visitor information', location: 'Location',
     reviewCount: (count: string) => `${count} reviews`,
     sourceChecked: 'Source checked', via: 'via',
-    access: 'Getting there', map: 'Open map', reviews: 'Visitor reviews', reviewLink: 'See ratings and reviews on Google Maps',
-    source: 'Visitor reference', photo: 'Location photo', archivalPhoto: 'Photo of the original site', visit: 'Plan your visit', faq: 'Frequently asked questions',
+    reviews: 'Visitor reviews', reviewLink: 'See ratings and reviews on Google Maps',
+    source: 'Visitor reference', storySource: 'History and visitor information source', photo: 'Location photo', archivalPhoto: 'Archival photo', visit: 'Plan your visit', faq: 'Frequently asked questions',
     locationQuestion: 'Where is this attraction?', reviewQuestion: 'Where can I read visitor reviews?',
     marketQuestion: 'How do I plan a visit from Sibu Central Market?',
     marketAnswer: 'Start with the market guide to plan your first stop, then use this attraction’s map to check the route between the two.',
-    transport: 'Use this attraction’s map pin to plan your trip from Sibu Central Market. Check the walking distance or take a taxi or a ride-hailing car for a longer journey.',
   },
   zh: {
-    facts: '游览信息', location: '位置', operator: '管理方',
-    roles: { maintenance: '维护单位', parish: '教会或教区', visits: '参观接待', regulator: '河运主管部门' },
+    facts: '游览信息', location: '位置',
     reviewCount: (count: string) => `${count} 则评价`,
     sourceChecked: '资料查阅日期', via: '经由',
-    access: '交通方式', map: '打开地图', reviews: '游客评价', reviewLink: '在 Google 地图查看评分与评价',
-    source: '游览资料', photo: '实景照片', archivalPhoto: '旧址照片', visit: '游览建议', faq: '常见问题',
+    reviews: '游客评价', reviewLink: '在 Google 地图查看评分与评价',
+    source: '游览资料', storySource: '历史与参观资料', photo: '实景照片', archivalPhoto: '历史照片', visit: '游览建议', faq: '常见问题',
     locationQuestion: '景点在哪里？', reviewQuestion: '在哪里看游客评价？',
     marketQuestion: '怎样从诗巫中央市场安排这段行程？',
     marketAnswer: '先看中央市场指南安排第一站，再用本页地图查看两地之间的路线。',
-    transport: '从诗巫中央市场出发时，请以这处景点的地图标记为目的地。先看步行距离，较远的行程可选择计程车或网约车。',
   },
 }[locale];
 ---
-<BaseLayout locale={locale} canonical={nearbyPath(place)} title={summary} description={experience} image={facts?.archivalPhoto ? undefined : image} imageAlt={facts?.archivalPhoto ? undefined : name} marketDetails={false}>
+<BaseLayout locale={locale} canonical={nearbyPath(place)} title={summary} description={experience} image={preview} imageAlt={preview ? name : undefined} marketDetails={false}>
   <script type="application/ld+json" is:inline set:html={JSON.stringify(nearbySchema(place, locale))}></script>
   <article class="topic-page">
     <header class="hero" id="hero">
@@ -66,35 +69,54 @@ const copy = {
         <p class="section-eyebrow">{nearbyLabel[locale]}</p>
         <h1>{name}</h1>
         <p class="section-desc">{facts?.address ?? "Sibu, Sarawak"}</p>
-        <a class="btn-primary" href={map}>{copy.map}</a>
+        <a class="btn-primary" href={map}>{mapLabel}</a>
       </div>
     </header>
     <section class="section container">
-      <h2 class="section-title">{copy.facts}</h2>
-      <div class="card">
+      <h2 class="section-title">{about}</h2>
+      {facts?.operator && (
+        <p class="section-desc">
+          <strong>{guide.roles[facts.operator.role ?? 'management']} </strong>
+          <a href={facts.operator.url}>{facts.operator.name[locale]}</a>
+        </p>
+      )}
+      <p class="section-desc">{background}</p>
+      <div class="card mt-6" aria-label={copy.facts}>
         <p class="card-title">{copy.location}</p>
         <p class="card-text">{facts?.address ?? name} · Sibu, Sarawak</p>
-        {facts?.operator && (
-          <div class="mt-3">
-            <p class="card-title">{facts.operator.role ? copy.roles[facts.operator.role] : copy.operator}</p>
-            <a href={facts.operator.url}>{facts.operator.name[locale]}</a>
-          </div>
-        )}
+
         <a href={place.source}>{copy.source}</a>
+        {place.guideSource && <p class="mt-2"><a href={place.guideSource}>{copy.storySource}</a></p>}
       </div>
       <figure class="mt-6">
         <img class="h-auto max-w-full rounded-xl" src={image} alt={facts?.archivalPhoto ? `${name} · ${copy.archivalPhoto}` : name} decoding="async" />
         <figcaption><a href={place.photo}>{facts?.archivalPhoto ? copy.archivalPhoto : copy.photo} · {new URL(place.photo).hostname === 'commons.wikimedia.org' ? 'Wikimedia Commons' : 'Visit Sibu'}</a></figcaption>
       </figure>
+      {place.extraPhotos?.map((photo) => (
+        <figure class="mt-6">
+          <img class="h-auto max-w-full rounded-xl" src={photo.path} alt={photo.alt[locale]} loading="lazy" decoding="async" />
+          <figcaption><a href={photo.source}>{photo.alt[locale]} · {photo.credit}</a></figcaption>
+        </figure>
+      ))}
     </section>
     <section class="section container">
       <h2 class="section-title">{copy.visit}</h2>
       <p class="section-desc">{experience}</p>
     </section>
     <section class="section container">
-      <h2 class="section-title">{copy.access}</h2>
-      <p class="section-desc">{copy.transport}</p>
-      <a href={map}>{copy.map}</a>
+      <h2 class="section-title">{guide.walk}</h2>
+      <ol class="topic-bullets list-decimal">
+        {place.route[locale].map((stop) => <li>{stop}</li>)}
+      </ol>
+    </section>
+    <section class="section container">
+      <h2 class="section-title">{guide.access}</h2>
+      <p class="section-desc">{approach}</p>
+      <a href={map}>{mapLabel}</a>
+    </section>
+    <section class="section container">
+      <h2 class="section-title">{guide.photoSpots}</h2>
+      <p class="section-desc">{photoTip}</p>
     </section>
     <section class="section container">
       <h2 class="section-title">{copy.reviews}</h2>
@@ -116,8 +138,16 @@ const copy = {
       <h2 class="section-title">{copy.faq}</h2>
       <div class="faq">
         <details class="faq-item">
+          <summary>{guide.why}</summary>
+          <p>{experience}</p>
+        </details>
+        <details class="faq-item">
+          <summary>{guide.photoQuestion}</summary>
+          <p>{photoTip}</p>
+        </details>
+        <details class="faq-item">
           <summary>{copy.locationQuestion}</summary>
-          <p>{facts?.address ?? name} · Sibu, Sarawak · <a href={map}>{copy.map}</a></p>
+          <p>{facts?.address ?? name} · Sibu, Sarawak · <a href={map}>{mapLabel}</a></p>
         </details>
         <details class="faq-item">
           <summary>{copy.reviewQuestion}</summary>

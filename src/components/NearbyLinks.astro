@@ -8,7 +8,8 @@ interface Props {
 }
 
 const { locale, directory = false } = Astro.props;
-const links = directory ? places : places.slice(0, 3);
+const featured = ['rejang-esplanade-sibu-waterfront', 'tua-pek-kong-temple', 'sibu-heritage-centre'];
+const links = directory ? places : featured.flatMap((slug) => places.filter((place) => place.slug === slug));
 const all = { ms: 'Lihat semua tarikan', en: 'See all attractions', zh: '查看全部周边景点' };
 ---
 <section class="section container" id="nearby">

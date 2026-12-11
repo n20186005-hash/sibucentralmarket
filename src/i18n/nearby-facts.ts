@@ -66,6 +66,13 @@ export const nearbyFacts: Record<string, VisitorFacts | undefined> = {
       url: 'https://smc.gov.my/web/subpage/news_view/1260',
     },
   },
+  'durin-bridge': {
+    operator: {
+      name: { ms: 'Jabatan Kerja Raya Sarawak', en: 'Sarawak Public Works Department', zh: '砂拉越公共工程局' },
+      role: 'maintenance',
+      url: 'https://www.theborneopost.com/2025/03/21/jkr-raising-level-of-durin-bridge-approach-would-prevent-flooding-from-cutting-off-route-in-future/',
+    },
+  },
   'fu-ling-methodist-church': {
     operator: {
       name: { ms: 'Gereja Methodist Fu Ling', en: 'Fu Ling Methodist Church', zh: '卫理公会福临堂' },
@@ -78,6 +85,7 @@ export const nearbyFacts: Record<string, VisitorFacts | undefined> = {
     address: 'Jalan Pulau',
     operator: { name: masland, url: 'https://www.methodistchurch.org.my/newsmaster.cfm?action=view&menuid=6&retrieveid=320' },
   },
+  'jade-dragon-temple': { address: 'Jalan Sibu–Bintulu' },
   'ku-tien-memorial-garden': {
     address: 'Jalan Bukit Lima',
     operator: {
@@ -121,9 +129,11 @@ export const nearbyFacts: Record<string, VisitorFacts | undefined> = {
     },
   },
   'sibu-gateway': { operator: councilParks },
-  'sibu-heritage-centre': { operator: { name: council, url: 'https://smc.gov.my/web/subpage/news_view/1169' } },
+  'sibu-heritage-centre': { address: 'Jalan Central', operator: { name: council, url: 'https://smc.gov.my/web/subpage/news_view/1169' } },
   'sibu-night-market': { address: 'Cross Road', operator: { name: council, url: 'https://smc.gov.my/web/subpage/webpage_view/167' } },
   'sri-maha-mariamman-temple': {
+    address: 'Jalan Orchid',
+    archivalPhoto: true,
     operator: {
       name: { ms: 'Persatuan Kuil Hindu Sibu', en: 'Sibu Hindu Temple Association', zh: '诗巫印度庙协会' },
       url: 'https://www.thestar.com.my/news/nation/2025/07/23/decades-of-faith-and-hard-work-transform-sibus-hindu-temple',

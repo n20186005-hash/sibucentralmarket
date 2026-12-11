@@ -24,17 +24,24 @@ export function nearbyImage(place: NearbyPlace): string {
   return `/gallery/nearby/${place.slug}.jpg`;
 }
 
+export function nearbyPreviewImage(place: NearbyPlace): string | undefined {
+  if (nearbyFacts[place.slug]?.archivalPhoto) return place.extraPhotos?.[0]?.path;
+  return nearbyImage(place);
+}
+
 export function nearbySchema(place: NearbyPlace, locale: Locale) {
+  const image = nearbyPreviewImage(place);
   return {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
     name: place.name[locale],
     description: place.experience[locale],
     url: absoluteUrl(locale, nearbyPath(place)),
-    image: nearbyFacts[place.slug]?.archivalPhoto ? undefined : absoluteUrl('ms', nearbyImage(place)),
+    image: image ? absoluteUrl('ms', image) : undefined,
     hasMap: nearbyMap(place),
     address: {
       '@type': 'PostalAddress',
+      streetAddress: nearbyFacts[place.slug]?.address,
       addressLocality: 'Sibu',
       addressRegion: 'Sarawak',
       addressCountry: 'MY',

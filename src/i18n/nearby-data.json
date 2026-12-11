@@ -3,7 +3,7 @@
     "slug": "rejang-esplanade-sibu-waterfront",
     "source": "https://www.visitsibu.com/rejang-esplanade-sibu-waterfront/",
     "photo": "https://www.visitsibu.com/wp-content/uploads/2012/09/sibu-wharf-002.jpg",
-    "query": "Rejang Esplanade, Sibu, Sarawak",
+    "query": "Rejang Esplanade, Sibu Waterfront, Sibu, Sarawak",
     "name": {
       "ms": "Persiaran Rajang",
       "en": "Rejang Esplanade",
@@ -13,7 +13,48 @@
       "ms": "Dari terminal bot ekspres, susuri persiaran ke arah Kingwood Hotel. Singgah di arca angsa untuk mengambil gambar berlatarbelakangkan Sungai Rajang.",
       "en": "From the express boat terminal, follow the promenade towards Kingwood Hotel. Stop at the swan monument to photograph it against the Rajang River.",
       "zh": "从快艇码头沿江往 Kingwood Hotel 方向走，在天鹅雕像处以拉让江作背景取景。"
-    }
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Persiaran ini siap pada 1988 dan menyediakan laluan awam berlandskap di tebing sungai yang masih sibuk. Perhatikan sambungannya dari jeti penumpang ke arah hotel.",
+      "en": "The esplanade was completed in 1988, giving the working waterfront a landscaped public promenade. Watch how the path connects the passenger wharf with the hotel end.",
+      "zh": "滨江步道于1988年完工，在繁忙的客运河岸旁增加了公共散步空间。留意步道如何把客运码头与酒店一端连起来。"
+    },
+    "photoTip": {
+      "ms": "Di arca angsa, beralih di persiaran sehingga sungai memenuhi latar foto. Kosongkan laluan naik bot.",
+      "en": "At the swan sculpture, step sideways on the promenade until the river fills the background. Keep the boarding ramps clear.",
+      "zh": "从天鹅雕塑旁沿步道侧移，让江面填满背景，避开登船通道。"
+    },
+    "route": {
+      "ms": [
+        "Terminal bot ekspres",
+        "arca angsa",
+        "tebing sungai arah Kingwood Hotel"
+      ],
+      "en": [
+        "Express boat terminal",
+        "swan sculpture",
+        "promenade towards Kingwood Hotel"
+      ],
+      "zh": [
+        "快艇码头",
+        "天鹅雕塑",
+        "Kingwood Hotel 方向的滨江步道"
+      ]
+    },
+    "guideSource": "https://www.sarawaktourism.com/web/places-to-visit/town-view/sibu/major-attractions/sibu-esplanade",
+    "extraPhotos": [
+      {
+        "path": "/gallery/nearby/rejang-esplanade-sibu-waterfront-view.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Swan_statue_at_the_Rajang_Esplanade.JPG",
+        "credit": "Wikimedia Commons",
+        "alt": {
+          "ms": "Foto arca angsa",
+          "en": "Waterfront swan sculpture",
+          "zh": "江滨天鹅雕塑"
+        }
+      }
+    ]
   },
   {
     "slug": "world-hii-convention-garden",
@@ -29,13 +70,41 @@
       "ms": "Cari tugu berinskripsi dan baca mengikut turutan untuk memahami kaitan taman dengan komuniti Hii.",
       "en": "Look for the inscribed monuments and read them in sequence to understand the garden’s connection with the Hii clan.",
       "zh": "沿园路依次看纪念碑和题刻，了解园区与许氏宗亲的联系。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Taman ini memperingati hubungan komuniti Hii dengan Sibu. Baca dedikasi sambil melihat susunan gerbang dan tugu.",
+      "en": "The garden commemorates the Hii clan’s ties to Sibu. Read the dedication alongside the layout of the gateway and monuments.",
+      "zh": "纪念园记录许氏宗亲与诗巫的联系。读完题刻，再看牌楼与纪念碑的布局。"
+    },
+    "photoTip": {
+      "ms": "Ambil gambar gerbang dari tengah laluan, kemudian condongkan sudut kamera untuk mengurangkan silau pada inskripsi.",
+      "en": "Take a front-on view of the gateway from the path, then photograph the inscriptions at an angle to reduce glare.",
+      "zh": "从园路正面拍牌楼，碑文有反光时换到斜侧取景。"
+    },
+    "route": {
+      "ms": [
+        "Gerbang taman",
+        "tugu dan inskripsi",
+        "laluan taman bersebelahan sungai"
+      ],
+      "en": [
+        "Garden gateway",
+        "monument and inscriptions",
+        "riverside path"
+      ],
+      "zh": [
+        "纪念园牌楼",
+        "纪念碑与题刻",
+        "临江园路"
+      ]
     }
   },
   {
     "slug": "tua-pek-kong-temple",
     "source": "https://www.visitsibu.com/tua-pek-kong-temple/",
     "photo": "https://www.visitsibu.com/wp-content/uploads/2012/09/tua-pek-tong-030.jpg",
-    "query": "Sibu Tua Pek Kong Temple, Sibu, Sarawak",
+    "query": "Eng Ann Teng Tua Pek Kong Temple, Jalan Temple, Sibu, Sarawak",
     "name": {
       "ms": "Tokong Tua Pek Kong Sibu",
       "en": "Sibu Tua Pek Kong Temple",
@@ -45,6 +114,34 @@
       "ms": "Mulakan di halaman tokong dan lihat pagoda tujuh tingkat di sisi sungai. Beri laluan kepada orang yang bersembahyang.",
       "en": "Start in the temple courtyard, then look up at the seven-storey pagoda beside the river. Leave the worship routes clear.",
       "zh": "从庙前庭院看起，再抬头看临江的七层观音塔。参观时给进香的人留出通道。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Eng Ann Teng ialah tempat ibadat di tepi sungai. Bumbung bertingkat pagoda tujuh tingkat jelas berbeza daripada halaman tokong yang rendah.",
+      "en": "Eng Ann Teng is a riverfront place of worship. The stacked eaves of the seven-storey pagoda make a useful contrast with the lower temple courtyard.",
+      "zh": "永安亭是江边的祭祀场所。七层观音塔的层叠檐口，与尺度较低的庙前庭院形成对照。"
+    },
+    "photoTip": {
+      "ms": "Rakam pagoda dari tepi halaman. Jika pintu kawasan tokong sibuk, cuba sudut kedua dari tebing sungai awam.",
+      "en": "Frame the tower from the courtyard edge, and take a second view from the public riverside if the precinct entrance is busy.",
+      "zh": "在庭院边缘拍塔身，庙门人多时到公共滨江步道换一个角度。"
+    },
+    "route": {
+      "ms": [
+        "Jalan Temple",
+        "halaman tokong",
+        "pandangan pagoda dari tepi sungai"
+      ],
+      "en": [
+        "Jalan Temple",
+        "temple courtyard",
+        "riverside view of the pagoda"
+      ],
+      "zh": [
+        "Jalan Temple",
+        "庙前庭院",
+        "江边观音塔视角"
+      ]
     }
   },
   {
@@ -61,13 +158,41 @@
       "ms": "Berhenti di pintu taman untuk melihat reka landskap, kemudian ikut laluan bagi melihat hiasan taman dari dekat.",
       "en": "Pause at the garden entrance to take in the landscaping, then follow the paths to see the ornamental features from ground level.",
       "zh": "在入口看园林布局，再沿园路近看庭园小景。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Persatuan Chiang Chuan membina taman ini sempena 150 tahun penempatan Hokkien di lembangan Rajang. Astaka dan susun atur taman menghadap sungai.",
+      "en": "The Chiang Chuan Association built the garden to mark 150 years of Hokkien settlement in the Rajang basin. Its pavilion and river-facing layout put that history in sight of the waterway.",
+      "zh": "漳泉公会兴建此园，纪念福建闽南移民在拉让江流域定居150周年。亭子与临江布局把这段历史放回江岸环境中。"
+    },
+    "photoTip": {
+      "ms": "Dari laluan terbuka, rakam bumbung astaka bersama sungai. Patuhi penghadang di kawasan pembaikan.",
+      "en": "From the open path, frame the pavilion roof and the water together. Observe any barriers around repair work.",
+      "zh": "站在开放园路拍亭顶与江面，遇维修围挡就留在外侧。"
+    },
+    "route": {
+      "ms": [
+        "Pintu taman",
+        "laluan landskap",
+        "pandangan astaka dari luar"
+      ],
+      "en": [
+        "Garden entrance",
+        "landscaped path",
+        "exterior view of the pavilion"
+      ],
+      "zh": [
+        "庭园入口",
+        "园林步道",
+        "亭子外围观景点"
+      ]
     }
   },
   {
     "slug": "sibu-heritage-centre",
     "source": "https://www.visitsibu.com/sibu-heritage-centre/",
     "photo": "https://www.visitsibu.com/wp-content/uploads/2012/09/sibu-heritage-centre-001.jpg",
-    "query": "Sibu Heritage Centre, Sibu, Sarawak",
+    "query": "Sibu Heritage Centre, Jalan Central, Sibu, Sarawak",
     "name": {
       "ms": "Pusat Warisan Sibu",
       "en": "Sibu Heritage Centre",
@@ -77,7 +202,36 @@
       "ms": "Lihat pameran komuniti tempatan dan perkembangan bandar sebelum berjalan ke jalan lama dan tebing sungai.",
       "en": "Visit the exhibits on local communities and the town’s development before setting out to see the old streets and waterfront.",
       "zh": "先看介绍当地族群与城市发展的展览，再走老街和江边，把展厅里的历史与街景对上。"
-    }
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Pameran di pusat ini menelusuri penghijrahan dan sumbangan pelbagai komuniti di tengah Sarawak. Bandingkan pameran peneroka Cina awal dengan pameran etnik tempatan lain.",
+      "en": "The centre’s exhibits trace migration and the contributions of several communities in central Sarawak. Compare the displays about early Chinese settlers with those on other local ethnic groups.",
+      "zh": "展览梳理移民历史及砂拉越中部各社群的贡献。可以对照早期华人移民和其他本地族群的展陈。"
+    },
+    "photoTip": {
+      "ms": "Rakam muka bangunan dari laluan awam. Semak peraturan galeri sebelum mengambil gambar pameran.",
+      "en": "Use the public approach for a wide shot of the façade. Check gallery rules before photographing displays.",
+      "zh": "从公共通道拍建筑正面，拍展品前先看馆内规定。"
+    },
+    "route": {
+      "ms": [
+        "Pintu masuk Jalan Central",
+        "pameran komuniti",
+        "kedai lama pusat bandar"
+      ],
+      "en": [
+        "Jalan Central entrance",
+        "community galleries",
+        "downtown shophouses"
+      ],
+      "zh": [
+        "Jalan Central 入口",
+        "社群历史展厅",
+        "市中心老店屋"
+      ]
+    },
+    "guideSource": "https://www.sarawaktourism.com/web/things-to-do/thing-view/culture/local-handicrafts-and-heritage-centres/sibu-heritage-centre"
   },
   {
     "slug": "lau-king-howe-hospital-memorial-museum",
@@ -93,6 +247,34 @@
       "ms": "Bandingkan peralatan perubatan lama dengan foto kehidupan di hospital dan luangkan masa melihat pameran mengenai hospital terdahulu.",
       "en": "Compare the old medical instruments with the photographs of hospital life and leave time for the exhibits about the former hospital.",
       "zh": "对照旧医疗器械和医院生活照片，留点时间看原医院的历史介绍。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Muzium ini dibuka pada 1996 untuk memelihara sejarah hospital lama. Lihat alatan bersama foto zaman itu untuk memahami kegunaannya.",
+      "en": "The museum opened in 1996 to preserve the former hospital’s story. Look at instruments beside period photographs to see how the equipment was used.",
+      "zh": "纪念馆于1996年开放，保存原医院的历史。把医疗器械和当年的照片对照看，更容易理解器具用途。"
+    },
+    "photoTip": {
+      "ms": "Ambil gambar muka hospital lama dari laluan awam. Tanya petugas tentang peraturan foto di galeri.",
+      "en": "Photograph the front of the former hospital from the public approach. Ask staff about taking photos in the galleries.",
+      "zh": "从公共通道拍旧医院正面，进入展厅后先向馆员询问拍摄规定。"
+    },
+    "route": {
+      "ms": [
+        "Jalan Lau King Howe",
+        "bangunan hospital lama",
+        "pameran alat perubatan"
+      ],
+      "en": [
+        "Jalan Lau King Howe",
+        "former hospital building",
+        "medical instrument exhibits"
+      ],
+      "zh": [
+        "Jalan Lau King Howe",
+        "旧医院建筑",
+        "医疗器械展区"
+      ]
     }
   },
   {
@@ -109,6 +291,34 @@
       "ms": "Singgah sebentar di mercu tanda pusat bandar ini. Tangkap gambar hiasan dari dataran awam sebelum meneruskan perjalanan.",
       "en": "Use the gateway as a short city-centre stop. Photograph the decorative features from the public plaza before continuing along the street.",
       "zh": "把门户广场当作市中心短暂停留的一站，从公共广场拍装饰景观，再沿街继续走。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Gerbang Sibu direka sebagai pintu masuk simbolik ke bandar. Air pancut, pentas dan datarannya membentuk ruang terbuka bersebelahan taman angsa.",
+      "en": "Sibu Gateway was designed as a symbolic entrance to town. The fountains, stage and broad plaza make it easy to read the layout before continuing to the neighbouring swan garden.",
+      "zh": "门户广场是一座象征性的城市入口。从喷泉、舞台和开阔的广场可以读出布局，旁边就是天鹅园。"
+    },
+    "photoTip": {
+      "ms": "Dari pinggir dataran awam, ambil gambar keseluruhan bumbung. Gunakan lintasan bertanda untuk menyeberang.",
+      "en": "Stand at the public edge of the plaza for a wide view of the canopy. Cross the street only at a marked crossing.",
+      "zh": "从公共广场边缘拍棚顶全景，要过街就走有标识的过街处。"
+    },
+    "route": {
+      "ms": [
+        "Pinggir dataran",
+        "kawasan pentas",
+        "Taman Angsa Lim"
+      ],
+      "en": [
+        "Plaza edge",
+        "stage area",
+        "Lin’s Swan Garden"
+      ],
+      "zh": [
+        "广场外缘",
+        "舞台一带",
+        "林氏天鹅园"
+      ]
     }
   },
   {
@@ -125,6 +335,34 @@
       "ms": "Cari arca angsa dan dua belas haiwan zodiak di taman bersebelahan Gerbang Sibu. Perhatikan susunannya dari tepi laluan taman.",
       "en": "Find the swan and twelve zodiac animals in the garden beside Sibu Gateway. Look at how the sculptures are arranged from the edge of the garden path.",
       "zh": "在诗巫门户广场旁的林氏天鹅园找天鹅和十二生肖雕像。站在园路边看它们的排列。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Majlis dan Persatuan Klan Lim menaja taman ini, yang dibuka pada 2005. Arca angsa menghadap selatan dan dikelilingi dua belas haiwan zodiak.",
+      "en": "The council and Lin Clan Association commissioned this garden, which opened in 2005. The south-facing swan is surrounded by the twelve zodiac animals.",
+      "zh": "市议会与林氏宗亲组织共同推动建园，2005年开放。朝南的天鹅雕塑周围排布着十二生肖。"
+    },
+    "photoTip": {
+      "ms": "Cuba sudut rendah dari laluan dengan dua arca zodiak di hadapan dan angsa di belakang.",
+      "en": "Try a low angle from the path with two zodiac figures in the foreground and the swan rising behind them.",
+      "zh": "在园路上用低角度，让两座生肖雕塑作前景，天鹅雕像留在后方。"
+    },
+    "route": {
+      "ms": [
+        "Gerbang Sibu",
+        "arca angsa",
+        "laluan arca zodiak"
+      ],
+      "en": [
+        "Sibu Gateway",
+        "swan sculpture",
+        "zodiac sculpture path"
+      ],
+      "zh": [
+        "门户广场",
+        "天鹅雕像",
+        "十二生肖雕塑园路"
+      ]
     }
   },
   {
@@ -141,6 +379,34 @@
       "ms": "Lihat muka hadapan katedral dari kawasan luar dan semak pengumuman paroki jika bercadang menghadiri misa atau masuk ke gereja.",
       "en": "See the cathedral frontage from the grounds and check parish notices if you plan to attend Mass or enter the church.",
       "zh": "先从室外看主教座堂正面，打算入内或参加弥撒时先看堂区公告。"
+    },
+    "access": "town",
+    "background": {
+      "ms": "Katedral ini ialah pusat Keuskupan Katolik Sibu. Muka hadapan utama menandakan peralihan dari laluan awam ke ruang ibadat.",
+      "en": "The Cathedral is the seat of the Catholic Diocese of Sibu. The main frontage marks the transition from the public approach to the worship space.",
+      "zh": "圣心主教座堂是天主教诗巫教区的主教座堂。沿公共通道走向正面入口，可观察室外空间与礼拜空间的过渡。"
+    },
+    "photoTip": {
+      "ms": "Ambil gambar muka gereja dari halaman apabila dibenarkan. Kosongkan pintu untuk jemaah yang tiba untuk misa.",
+      "en": "Photograph the front from the forecourt when access permits, leaving the doorway clear for people arriving for Mass.",
+      "zh": "庭院开放时可在前场拍正面，弥撒前后避免挡住入口。"
+    },
+    "route": {
+      "ms": [
+        "Laluan awam",
+        "muka katedral",
+        "ruang ibadat jika dibenarkan"
+      ],
+      "en": [
+        "Public approach",
+        "cathedral frontage",
+        "worship area when open to visitors"
+      ],
+      "zh": [
+        "公共通道",
+        "主教座堂正面",
+        "经许可进入礼拜空间"
+      ]
     }
   },
   {
@@ -157,6 +423,31 @@
       "ms": "Pusat Sivik ditutup untuk kerja pengubahsuaian. Pembukaan semula pusat ini disasarkan pada Jun 2028. Untuk pameran sejarah bandar sekarang, kunjungi Pusat Warisan Sibu di pusat bandar.",
       "en": "The Civic Centre is closed for renovation, with reopening targeted for June 2028. For a museum visit now, head to the separate Sibu Heritage Centre downtown.",
       "zh": "民众会堂因翻修暂停开放，预计于2028年6月重新开放。近期想看诗巫历史展览，可去市中心的诗巫文化遗产中心。"
+    },
+    "access": "town",
+    "background": {
+      "ms": "Muzium ini terletak di Pusat Sivik, berasingan daripada Pusat Warisan di tengah bandar. Kerja kini termasuk penggantian bumbung yang rosak.",
+      "en": "The museum was housed at the Civic Centre, a separate venue from the downtown Heritage Centre. The present work includes replacing the damaged roof.",
+      "zh": "文物馆设在民众会堂，与市中心的文化遗产中心分属两处。当前工程包括更换受损屋顶。"
+    },
+    "photoTip": {
+      "ms": "Semasa pengubahsuaian, gunakan tepi jalan awam untuk melihat bangunan dan kekal di luar kawasan kerja.",
+      "en": "During renovation, use only the public roadside for an exterior view and stay outside the work perimeter.",
+      "zh": "翻修期间从公共道路看外观，拍摄时留在施工范围之外。"
+    },
+    "route": {
+      "ms": [
+        "Pandangan dari jalan awam",
+        "Pusat Warisan Sibu di pusat bandar"
+      ],
+      "en": [
+        "View from the public road",
+        "Sibu Heritage Centre downtown"
+      ],
+      "zh": [
+        "公共道路看会堂外观",
+        "市中心诗巫文化遗产中心"
+      ]
     }
   },
   {
@@ -173,6 +464,34 @@
       "ms": "Baca maklumat pada tugu dan kisah peneroka Foochow, kemudian teruskan berjalan di kawasan Sungai Merah.",
       "en": "Read the memorial alongside the story of the Foochow settlers, then continue through the surrounding Sungai Merah neighbourhood.",
       "zh": "在纪念碑旁阅读福州移民定居的故事，再走走红河一带的街区。"
+    },
+    "access": "town",
+    "background": {
+      "ms": "Wong Nai Siong mengetuai penempatan awal Foochow di Sibu. Di Sungai Merah, potret dan inskripsi mengaitkan sejarah itu dengan kejiranannya.",
+      "en": "Wong Nai Siong led early Foochow settlement in Sibu. At Sungai Merah, the portrait and inscriptions connect the settlement story with the neighbourhood where it unfolded.",
+      "zh": "黄乃裳带领早期福州移民在诗巫定居。红河一带的纪念像与碑刻把移民故事连回当年的聚居地。"
+    },
+    "photoTip": {
+      "ms": "Rakam potret dari laluan taman, kemudian ambil foto inskripsi dari dekat selepas membacanya.",
+      "en": "Frame the portrait from the garden path, then take a closer photograph of the inscription after reading it.",
+      "zh": "从园路拍纪念像，读完后再近拍碑文。"
+    },
+    "route": {
+      "ms": [
+        "Pintu taman",
+        "tugu Wong Nai Siong",
+        "kawasan Sungai Merah"
+      ],
+      "en": [
+        "Garden entrance",
+        "Wong Nai Siong memorial",
+        "Sungai Merah neighbourhood"
+      ],
+      "zh": [
+        "纪念园入口",
+        "黄乃裳纪念碑",
+        "红河街区"
+      ]
     }
   },
   {
@@ -189,7 +508,36 @@
       "ms": "Mulakan dari bahagian bawah taman dan ikut laluan mendaki bertanda untuk melihat pemandangan dari atas. Pilih laluan bawah untuk lawatan singkat.",
       "en": "Start at the lower park, then take the marked uphill path for a higher view. Use the lower paths if you want a shorter outing.",
       "zh": "从山脚园区看起，想登高就走有标识的上坡道，时间短则留在下方园路。"
-    }
+    },
+    "access": "trail",
+    "background": {
+      "ms": "Majlis menyiapkan fasa pertama pada 1993 dan fasa kedua pada 1997. Bandingkan landskap taman bawah dengan laluan yang lebih curam di bukit.",
+      "en": "The council completed the first phase in 1993 and the second in 1997. Compare the planted lower park with the steeper routes on the hill.",
+      "zh": "市议会分别于1993年和1997年完成公园两期工程。游览时可对照下方园林与较陡的上坡步道。"
+    },
+    "photoTip": {
+      "ms": "Dari bahagian lapang laluan bawah, rakam kolam dan lereng serentak. Pilih laluan bawah selepas hujan.",
+      "en": "Use a clear section of the lower path to frame the pond and hillside together. Choose the lower loop after rain.",
+      "zh": "在下方开阔园路把池塘和山坡同框。雨后可优先走下方园路。"
+    },
+    "route": {
+      "ms": [
+        "Taman bawah",
+        "kolam",
+        "laluan mendaki bertanda atau kembali melalui taman bawah"
+      ],
+      "en": [
+        "Lower park",
+        "pond",
+        "marked uphill trail or return through the lower park"
+      ],
+      "zh": [
+        "山脚园区",
+        "池塘",
+        "有标识的上坡道或经下方园路折返"
+      ]
+    },
+    "guideSource": "https://smc.gov.my/web/subpage/webpage_view/287"
   },
   {
     "slug": "ku-tien-memorial-garden",
@@ -205,13 +553,41 @@
       "ms": "Ikut laluan taman ke binaan peringatan dan baca inskripsi mengenai sejarah komuniti Ku Tien.",
       "en": "Follow the garden path to the commemorative features and read the inscriptions on the Ku Tien community’s history.",
       "zh": "顺园路走到纪念设施，读碑刻了解古田乡亲在诗巫的历史。"
+    },
+    "access": "trail",
+    "background": {
+      "ms": "Persatuan Kutien Sarawak mengambil alih taman terdahulu pada 2003 dan membina landskap peringatan. Inskripsi merakam sejarah persatuan, manakala kolam menjadi tempat berehat.",
+      "en": "The Sarawak Kutien Association adopted the former garden in 2003 and built a memorial landscape. The inscriptions record the association’s history and the pond adds a quieter stop.",
+      "zh": "砂拉越古田公会于2003年认养原有园地并改建为纪念公园。碑刻记录公会历史，池畔适合稍停。"
+    },
+    "photoTip": {
+      "ms": "Cuba laluan di seberang astaka kolam untuk mendapat pantulan. Baca tugu sebelum merakam butiran.",
+      "en": "Try the path opposite the pond shelter for a reflection. Read the monument before taking close-up photos.",
+      "zh": "可从池畔对着亭子的园路拍倒影，近拍纪念碑之前先读题刻。"
+    },
+    "route": {
+      "ms": [
+        "Gerbang taman",
+        "tugu dan inskripsi",
+        "laluan di sisi kolam"
+      ],
+      "en": [
+        "Garden gateway",
+        "monument and inscriptions",
+        "pond-side path"
+      ],
+      "zh": [
+        "公园门楼",
+        "纪念碑与题刻",
+        "池畔园路"
+      ]
     }
   },
   {
     "slug": "al-qadim-mosque",
     "source": "https://smc.gov.my/web/subpage/news_view/1207",
     "photo": "https://commons.wikimedia.org/wiki/File:Al-Qadim_Mosque%2C_Sibu.JPG",
-    "query": "Masjid Al Qadim Sibu, Sibu, Sarawak",
+    "query": "Masjid Al Qadim, Jalan Tun Abang Haji Openg, Sibu, Sarawak",
     "name": {
       "ms": "Masjid Al Qadim Sibu",
       "en": "Masjid Al Qadim Sibu",
@@ -221,13 +597,41 @@
       "ms": "Lihat masjid lama di Jalan Tun Abang Haji Openg. Perhatikan bumbung bertingkat dari jalan dan bandingkan bentuknya dengan Masjid An-Nur.",
       "en": "See the old mosque on Jalan Tun Abang Haji Openg. From the street, look for the layered roof and compare its outline with the larger An-Nur Mosque.",
       "zh": "到 Jalan Tun Abang Haji Openg 看老清真寺，从街边看层叠的屋顶，再和安努尔清真寺的轮廓作对照。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Sejarah masjid lama ini bermula pada 1861. Kerja pemuliharaan mengekalkan bumbung bertingkat yang membezakannya daripada masjid berkubah yang lebih baharu.",
+      "en": "The old mosque traces its history to 1861. Conservation retained the layered roof that distinguishes it from newer domed mosques.",
+      "zh": "古清真寺的历史可追溯到1861年。修缮保留了层叠屋顶，与较晚兴建的穹顶清真寺形成对照。"
+    },
+    "photoTip": {
+      "ms": "Dari tepi jalan awam, ambil sudut serong supaya setiap lapisan bumbung jelas.",
+      "en": "From the public roadside, move to an oblique angle to separate the roof layers in the frame.",
+      "zh": "从公共道路斜侧取景，让各层屋顶在画面中分开。"
+    },
+    "route": {
+      "ms": [
+        "Jalan Tun Abang Haji Openg",
+        "pandangan sisi bumbung",
+        "pintu masuk jika dibenarkan"
+      ],
+      "en": [
+        "Jalan Tun Abang Haji Openg",
+        "side view of the roof",
+        "entrance when permitted"
+      ],
+      "zh": [
+        "Jalan Tun Abang Haji Openg",
+        "屋顶侧面",
+        "经许可到入口"
+      ]
     }
   },
   {
     "slug": "bawang-assan-longhouses",
     "source": "https://www.visitsibu.com/bawang-assan-iban-longhouse/",
     "photo": "https://commons.wikimedia.org/wiki/File:Bawang_Assan_longhouses%2C_Sibu.JPG",
-    "query": "Bawang Assan Iban Longhouses, Sibu, Sarawak",
+    "query": "Bawang Assan Iban Longhouses, Bawang Assan, Sibu, Sarawak",
     "name": {
       "ms": "Rumah Panjang Iban Bawang Assan",
       "en": "Bawang Assan Iban Longhouses",
@@ -237,6 +641,34 @@
       "ms": "Atur lawatan dengan tuan rumah sebelum bertolak. Ruai ialah ruang kehidupan bersama, jadi minta izin sebelum mengambil gambar atau memasuki ruang keluarga.",
       "en": "Arrange a hosted visit before leaving town. The communal veranda is a living space, so ask your host before taking photos or entering family areas.",
       "zh": "离开市区前先联系接待方。长屋的公共走廊是居民的生活空间，拍照或进入住户区域前先征得同意。"
+    },
+    "access": "host",
+    "background": {
+      "ms": "Bawang Assan ialah penempatan rumah panjang Iban, dengan ruang keluarga menghadap ruai bersama. Program inap desa menghubungkan pelawat dengan keluarga peserta.",
+      "en": "Bawang Assan is an Iban longhouse settlement, with family rooms opening onto a communal veranda. The homestay programme connects visitors with participating households.",
+      "zh": "巴旺阿山是伊班长屋聚落，住户空间连着共用长廊。想了解长屋日常，可由民宿计划安排参与接待的住户。"
+    },
+    "photoTip": {
+      "ms": "Dengan izin tuan rumah, rakam ruai dari hujungnya untuk menunjukkan panjangnya. Elakkan merakam penghuni atau ruang peribadi tanpa kebenaran.",
+      "en": "With your host’s permission, frame the veranda from one end to show its length. Keep people and private rooms out of the frame unless invited.",
+      "zh": "征得接待方同意后，从长廊一端拍纵深。拍住户或私人房间前另行征求同意。"
+    },
+    "route": {
+      "ms": [
+        "Tempat bertemu tuan rumah",
+        "ruai bersama",
+        "aktiviti yang dipersetujui"
+      ],
+      "en": [
+        "Meet your host",
+        "communal veranda",
+        "prearranged activity"
+      ],
+      "zh": [
+        "与接待方会合",
+        "共用长廊",
+        "预约的体验项目"
+      ]
     }
   },
   {
@@ -253,13 +685,41 @@
       "ms": "Susuri gerai di Cross Road pada waktu petang. Pusing sekali sebelum memilih makanan, kemudian beralih ke tepi supaya laluan lapang.",
       "en": "Walk the Cross Road stalls in the evening. Make a quick circuit before deciding what to eat, then step out of the aisle to enjoy it.",
       "zh": "傍晚到 Cross Road 逛摊，先走一圈再决定吃什么，买好后走到通道旁慢慢吃。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Majlis mengumumkan perpindahan pasar dari tapak lama di Market Road ke Cross Road. Gerai malam memperlihatkan suasana niaga yang berbeza daripada pasar siang.",
+      "en": "The council announced the move from the former Market Road location to Cross Road. The evening stalls show a different side of Sibu’s trading life from the daytime market.",
+      "zh": "市议会曾公布夜市从原 Market Road 路段迁往 Cross Road。傍晚展开的摊档，与中央市场白天的交易气氛不同。"
+    },
+    "photoTip": {
+      "ms": "Ambil gambar deretan gerai dari tepi ketika senja, apabila lampu menyala dan langit masih berwarna. Minta izin sebelum merakam wajah dari dekat.",
+      "en": "Shoot along a stall row from the edge at dusk, when lights are on and the sky still has colour. Ask before taking close portraits.",
+      "zh": "黄昏摊灯亮起、天空仍有颜色时，从边上顺摊位一排取景。近拍摊主先征得同意。"
+    },
+    "route": {
+      "ms": [
+        "Pintu deretan gerai",
+        "satu pusingan melihat pilihan",
+        "kembali ke gerai pilihan"
+      ],
+      "en": [
+        "Start of stall rows",
+        "one circuit to see the options",
+        "return to your chosen stall"
+      ],
+      "zh": [
+        "摊档入口",
+        "绕一圈看选择",
+        "回到想吃的摊位"
+      ]
     }
   },
   {
     "slug": "fort-brooke-memorial",
     "source": "https://commons.wikimedia.org/wiki/File:Fort_Brooke_memorial%2C_Sibu%2C_Sarawak.jpg",
     "photo": "https://commons.wikimedia.org/wiki/File:Fort_Brooke_memorial%2C_Sibu%2C_Sarawak.jpg",
-    "query": "Fort Brooke Memorial Sibu, Sibu, Sarawak",
+    "query": "Fort Brooke Memorial, Sibu Town Square, Sibu, Sarawak",
     "name": {
       "ms": "Tugu Kubu Brooke Sibu",
       "en": "Fort Brooke Memorial Sibu",
@@ -269,6 +729,34 @@
       "ms": "Baca plak di tugu sebelum meneruskan perjalanan ke deretan kedai lama. Singgah sebentar untuk mengenali sejarah kubu terdahulu.",
       "en": "Read the plaque at the memorial before continuing into the older commercial streets. Allow a short stop for the story of the former fort.",
       "zh": "到纪念碑先读铭牌，了解旧堡历史后再继续走进老商业街。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Tugu ini menandakan kubu lama di pertemuan Sungai Rajang dan Igan. Letaknya di antara dataran bandar dengan Lembaga Pelabuhan Rajang.",
+      "en": "The marker recalls the old fort at the meeting of the Rajang and Igan rivers. It stands between the town square and Rajang Port Authority.",
+      "zh": "纪念碑标示拉让江与伊干江交汇处附近的旧堡位置，位于城市广场与拉让港务局之间。"
+    },
+    "photoTip": {
+      "ms": "Ambil gambar plak dari hadapan, kemudian undur di ruang awam untuk merakam tugu bersama persekitarannya.",
+      "en": "Photograph the plaque straight on, then step back on the public side for a view of the marker in its surroundings.",
+      "zh": "先正面拍铭牌，再从公共区域往后退，把纪念碑和周边环境一起拍进去。"
+    },
+    "route": {
+      "ms": [
+        "Dataran bandar",
+        "plak tapak kubu",
+        "laluan awam berdekatan pelabuhan"
+      ],
+      "en": [
+        "Town square",
+        "fort marker",
+        "public path near the port"
+      ],
+      "zh": [
+        "城市广场",
+        "旧堡铭牌",
+        "港区附近公共通道"
+      ]
     }
   },
   {
@@ -285,6 +773,31 @@
       "ms": "Kunjungi taman di lokasi baharunya di Jalan Teku Barat 1. Taman ini memperingati sumbangan komuniti Hin Hua kepada pembangunan Sibu.",
       "en": "Visit the garden at its new site on Jalan Teku Barat 1. It commemorates the Hin Hua community’s contributions to the development of Sibu.",
       "zh": "兴化纪念园已迁至 Jalan Teku Barat 1。新园纪念兴化社群对诗巫发展的贡献。"
+    },
+    "access": "town",
+    "background": {
+      "ms": "Astaka dan landskap peringatan menghargai sumbangan komuniti Hin Hua kepada pembangunan Sibu. Taman ini dibina semula pada 2026 di Jalan Teku Barat 1.",
+      "en": "The pavilion and memorial landscape commemorate the Heng Hua community’s part in Sibu’s development. The park was rebuilt in 2026 at a new site on Jalan Teku Barat 1.",
+      "zh": "园内纪念设施记录兴化社群对诗巫发展的贡献。纪念园于2026年在 Jalan Teku Barat 1 的新址重建。"
+    },
+    "photoTip": {
+      "ms": "Di tapak baharu, rakam pandangan luas dari laluan awam sebelum mencari inskripsi. Foto arkib menunjukkan tapak lama.",
+      "en": "At the new site, begin with a wide view from the public approach, then look for the inscriptions. The archival photo shows the former site.",
+      "zh": "到新址先从公共通道拍一张全景，再找纪念题刻。页面的旧照记录的是原址。"
+    },
+    "route": {
+      "ms": [
+        "Tapak baharu di Jalan Teku Barat 1",
+        "tugu dan inskripsi"
+      ],
+      "en": [
+        "New site on Jalan Teku Barat 1",
+        "memorial and inscriptions"
+      ],
+      "zh": [
+        "Jalan Teku Barat 1 新址",
+        "纪念设施和题刻"
+      ]
     }
   },
   {
@@ -301,6 +814,34 @@
       "ms": "Mulakan di terminal penumpang bertentangan dengan pasar untuk melihat pengangkutan sungai. Semak pelepasan semasa di kaunter sebelum merancang perjalanan seterusnya.",
       "en": "Start at the passenger terminal opposite the market to see Sibu’s river transport. Verify current departures at the counter before planning an onward journey.",
       "zh": "到市场对面的客运码头看诗巫江上的运输。计划乘船往上游时，先在柜台查当天班次。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Jeti penumpang menghubungkan kawasan pasar dengan rangkaian pengangkutan sungai Sibu. Lihat bagaimana ruang tiket bersambung ke pontun dan jejantas naik bot.",
+      "en": "The passenger wharf links the market district with Sibu’s river transport network. Watch how the ticket hall connects to the pontoons and adjustable gangways.",
+      "zh": "客运码头把市场街区接入诗巫河运网络。留意售票大厅如何通过浮台和可随水位调整的坡道连接客船。"
+    },
+    "photoTip": {
+      "ms": "Gunakan persiaran awam untuk merakam deretan bot. Jauhi barisan penumpang dan jejantas naik bot.",
+      "en": "Use the public promenade for views of boats in line. Stay away from queues and passenger gangways.",
+      "zh": "到公共步道拍一排客船，避开候船队伍和登船坡道。"
+    },
+    "route": {
+      "ms": [
+        "Jalan Channel",
+        "ruang tiket",
+        "persiaran awam di luar jejantas penumpang"
+      ],
+      "en": [
+        "Jalan Channel",
+        "ticket hall",
+        "public promenade outside the boarding ramps"
+      ],
+      "zh": [
+        "Jalan Channel",
+        "售票大厅",
+        "登船坡道外的公共步道"
+      ]
     }
   },
   {
@@ -317,6 +858,34 @@
       "ms": "Lihat bahagian luar dari laluan awam dan hubungi pihak gereja sebelum masuk sekitar waktu ibadat.",
       "en": "See the exterior from the public approach, and check with the congregation before visiting the interior around a service.",
       "zh": "从公共道路看教堂外观，想在礼拜前后入内参观时，先联系教会。"
+    },
+    "access": "town",
+    "background": {
+      "ms": "Fu Ling ialah salah satu jemaah Methodist di Sibu. Bangunan sederhana yang menghadap jalan ini digunakan untuk ibadat, jadi atur lawatan mengikut jadual gereja.",
+      "en": "Fu Ling is one of Sibu’s Methodist congregations. The modest street-facing building is best understood as an active local church, with visits planned around worship.",
+      "zh": "福临堂是诗巫的卫理公会堂会之一。临街建筑朴素，仍供堂会礼拜，参观宜配合教会安排。"
+    },
+    "photoTip": {
+      "ms": "Dari ruang awam di luar pagar, rakam muka gereja secara luas tanpa menghalang laluan.",
+      "en": "From a public space outside the gate, take a wide shot that includes the frontage without blocking access.",
+      "zh": "在大门外的公共空间拍建筑正面，给进出的人留出通道。"
+    },
+    "route": {
+      "ms": [
+        "Laluan awam",
+        "muka gereja",
+        "masuk hanya jika dijemput"
+      ],
+      "en": [
+        "Public approach",
+        "church frontage",
+        "enter if invited"
+      ],
+      "zh": [
+        "公共通道",
+        "福临堂正面",
+        "经教会邀请入内"
+      ]
     }
   },
   {
@@ -333,6 +902,34 @@
       "ms": "Lihat tokong dari halaman masuk. Beri ruang kepada orang yang bersembahyang dan perhatikan hiasan pada bumbung serta pintu.",
       "en": "Take in the temple from the entrance courtyard. Give worshippers space and look for ornamentation on the roof and doorway.",
       "zh": "从入口庭院看庙宇，留出祭拜动线，再细看屋脊和门口的装饰。"
+    },
+    "access": "town",
+    "background": {
+      "ms": "Tokong ini ialah tempat ibadat masyarakat setempat. Lihat bumbung berlapis dan hiasan pintu dari halaman sebelum menghampiri dewan sembahyang.",
+      "en": "The temple is a local place of worship. Its layered roof and decorated entrance reward a slow look from the courtyard before approaching the prayer hall.",
+      "zh": "这座庙服务当地祭祀。从庭院先看两层屋檐和入口装饰，再走近殿内祭祀空间。"
+    },
+    "photoTip": {
+      "ms": "Mulakan dengan foto luas dari pintu halaman. Rakam butiran bumbung dari sisi tanpa memasuki laluan sembahyang.",
+      "en": "Start with a wide view from the courtyard entrance and photograph roof details from the side without stepping into the worship line.",
+      "zh": "从庭院入口拍全景，再从一侧拍屋脊细节，避开祭拜动线。"
+    },
+    "route": {
+      "ms": [
+        "Pintu halaman",
+        "sudut bumbung dari sisi",
+        "dewan jika dibenarkan"
+      ],
+      "en": [
+        "Courtyard entrance",
+        "side view of the roof",
+        "hall when visitor access permits"
+      ],
+      "zh": [
+        "庭院入口",
+        "侧面看屋檐",
+        "经许可参观殿堂"
+      ]
     }
   },
   {
@@ -349,7 +946,36 @@
       "ms": "Lihat jambatan merentasi Sungai Rajang ini ketika memandu ke selatan Sibu. Untuk foto, cari tempat berhenti yang sah di luar jambatan dengan pandangan ke rentangnya.",
       "en": "See this Rajang crossing on a drive south from Sibu. For a photograph, find a legal place off the bridge with a view of its span.",
       "zh": "从诗巫向南开车时经过这座跨拉让江的桥。想拍桥身，可在桥外找能合法停车、又能看到桥跨的位置。"
-    }
+    },
+    "access": "drive",
+    "background": {
+      "ms": "Jambatan Lanang ialah salah satu lintasan yang mengukuhkan hubungan jalan raya Sibu dengan kawasan lain di Sarawak. Perhatikan rentangnya berbanding kelebaran sungai.",
+      "en": "Lanang Bridge is one of the road crossings that strengthened Sibu’s links with the rest of Sarawak. Look at the span in relation to the broad river and its banks.",
+      "zh": "兰南大桥是改善诗巫与砂拉越其他地区公路联系的跨江工程之一。可以从两岸与宽阔江面的关系观察桥跨。"
+    },
+    "photoTip": {
+      "ms": "Rakam pandangan jauh hanya dari tempat berhenti yang sah di luar jambatan. Jadikan jambatan titik laluan memandu.",
+      "en": "Take a long view only from a legal stopping point off the bridge. Keep the bridge itself as a driving waypoint.",
+      "zh": "只在桥外能合法停车的位置拍远景，桥面适合作为行车途经点。"
+    },
+    "route": {
+      "ms": [
+        "Pendekatan dari Sibu",
+        "lintasan Jambatan Lanang",
+        "hentian sah di darat"
+      ],
+      "en": [
+        "Approach from Sibu",
+        "Lanang Bridge crossing",
+        "legal stop on land"
+      ],
+      "zh": [
+        "诗巫方向引道",
+        "驶过兰南大桥",
+        "岸上合法停车点"
+      ]
+    },
+    "guideSource": "https://sibu.sarawak.gov.my/web/subpage/webpage_view/100"
   },
   {
     "slug": "bukit-lima-nature-reserve",
@@ -365,7 +991,47 @@
       "ms": "Bermula dari pintu rizab, ikut denai hutan dan berpatah balik sebelum hari gelap. Bawa air dan kasut bertapak cengkaman untuk bahagian lembap.",
       "en": "Start at the reserve entrance, follow the forest trail and turn back before daylight fades. Bring water and shoes with grip for damp sections.",
       "zh": "从保护区入口走森林步道，天色暗下来前折返。带水，湿滑路段穿防滑鞋。"
-    }
+    },
+    "access": "trail",
+    "background": {
+      "ms": "Hutan paya gambut bandar yang dilindungi ini berbeza daripada kejiranan yang dibangunkan di sekelilingnya. Laluan bertingkat memberi pandangan ke tumbuhan dan tanah lembap di bawah.",
+      "en": "This protected urban peat swamp forest preserves a landscape that contrasts with the developed neighbourhood around it. The raised path gives a view of vegetation and wet ground below.",
+      "zh": "受保护的城市泥炭沼泽森林，与周围建成区形成鲜明对照。走在架高的步道上，可以观察下方的湿地和植被。"
+    },
+    "photoTip": {
+      "ms": "Rakam sepanjang laluan papan dari bahagian lebar. Perlahankan langkah di tempat basah dan beri laluan kepada orang lain.",
+      "en": "Photograph down the boardwalk from a wide section. Slow down in wet areas and leave room for people passing.",
+      "zh": "在较宽的步道段顺木栈道拍纵深，湿处放慢脚步，也给对向行人留出空间。"
+    },
+    "route": {
+      "ms": [
+        "Pintu rizab",
+        "laluan papan",
+        "berpatah balik melalui laluan yang sama"
+      ],
+      "en": [
+        "Reserve entrance",
+        "raised boardwalk",
+        "return along the same trail"
+      ],
+      "zh": [
+        "保护区入口",
+        "架高木栈道",
+        "沿原步道折返"
+      ]
+    },
+    "extraPhotos": [
+      {
+        "path": "/gallery/nearby/bukit-lima-nature-reserve-view.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukit_Lima_Forest_Reserve_entrance.jpg",
+        "credit": "Wikimedia Commons",
+        "alt": {
+          "ms": "Pintu masuk rizab",
+          "en": "Nature reserve entrance",
+          "zh": "自然保护区入口"
+        }
+      }
+    ]
   },
   {
     "slug": "durin-bridge",
@@ -381,7 +1047,36 @@
       "ms": "Lihat lintasan sungai ini dalam perjalanan dari Sibu ke hulu Rajang. Tetapkan jambatan sebagai titik laluan dan teruskan ke Durin untuk berehat.",
       "en": "See the river crossing on the drive between Sibu and the upper Rajang. Set the bridge as a driving waypoint and continue into Durin for a break.",
       "zh": "从诗巫开车往拉让江上游时经过这座跨江桥。把桥设为行车途经点，过桥继续到都林再停留。"
-    }
+    },
+    "access": "drive",
+    "background": {
+      "ms": "Jambatan Durin memperbaik hubungan jalan raya dari Sibu merentasi Rajang. Laluan masuk memperlihatkan keluasan sungai dalam perjalanan ke kawasan hulu.",
+      "en": "Durin Bridge improved road connections from Sibu across the Rajang. The approach gives a sense of the river’s scale on the route towards the upper valley.",
+      "zh": "都林大桥改善了诗巫跨越拉让江的公路连接。往上游方向行驶时，从引桥便能看出江面的宽度。"
+    },
+    "photoTip": {
+      "ms": "Pilih tempat berhenti awam di darat untuk mengambil gambar. Teruskan menyeberang jika tiada tempat sesuai.",
+      "en": "Choose a public stopping point on land for any photo. Cross the bridge first if there is no suitable pull-off.",
+      "zh": "想拍桥身，在岸上找公共停车位置。遇不到安全的停车处就先过桥。"
+    },
+    "route": {
+      "ms": [
+        "Pendekatan dari Sibu",
+        "lintasan Jambatan Durin",
+        "berhenti di kawasan Durin"
+      ],
+      "en": [
+        "Approach from Sibu",
+        "Durin Bridge crossing",
+        "stop in the Durin area"
+      ],
+      "zh": [
+        "诗巫方向引道",
+        "驶过都林大桥",
+        "到都林一带停留"
+      ]
+    },
+    "guideSource": "https://sibu.sarawak.gov.my/web/subpage/webpage_view/100"
   },
   {
     "slug": "hoover-memorial-square",
@@ -397,6 +1092,34 @@
       "ms": "Baca plak di dataran Jalan Pulau sebelum melihat bangunan Methodist di sekelilingnya. Lawatan dataran boleh dibuat berasingan daripada ibadat gereja.",
       "en": "Read the plaques in the square on Jalan Pulau before looking at the Methodist buildings around it. Keep the square stop separate from attending a service.",
       "zh": "在 Jalan Pulau 的广场先读纪念铭牌，再看周围的卫理公会建筑。逛广场和参加礼拜可以分开安排。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Gereja Methodist Masland membina dataran di sisi gereja untuk memperingati James Matthew Hoover. Lihat halaman terbuka dan plaknya; Taman Memorial Hoover terletak di lokasi lain.",
+      "en": "Masland Methodist Church laid out this square beside the church in memory of James Matthew Hoover. The open forecourt and its plaques explain why the site is distinct from Hoover Memorial Garden.",
+      "zh": "福源堂在教堂旁划出广场，纪念胡佛牧师。这里是有铭牌的开阔前场，与另一处胡佛纪念园分属两地。"
+    },
+    "photoTip": {
+      "ms": "Dari tepi dataran, rakam ruang terbuka bersama gereja sebelum menghampiri plak.",
+      "en": "From the edge of the square, frame the open space and church together, then move closer to read the plaques.",
+      "zh": "从广场边缘拍前场与教堂的关系，再走近读铭牌。"
+    },
+    "route": {
+      "ms": [
+        "Jalan Pulau",
+        "plak dataran",
+        "muka Gereja Methodist Masland"
+      ],
+      "en": [
+        "Jalan Pulau",
+        "square’s plaques",
+        "Masland Methodist Church frontage"
+      ],
+      "zh": [
+        "Jalan Pulau",
+        "广场纪念铭牌",
+        "福源堂正面"
+      ]
     }
   },
   {
@@ -413,13 +1136,41 @@
       "ms": "Dari Jalan Masjid, rangkum kubah dan menara yang berdiri berasingan dalam foto dari luar. Tanya tentang akses sebelum memasuki ruang solat.",
       "en": "From Jalan Masjid, frame the dome and detached minaret from outside. Ask about visitor access before entering the prayer area.",
       "zh": "从 Jalan Masjid 在室外把穹顶和独立宣礼塔拍在同一个画面里。想进礼拜区时先问访客安排。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Masjid ini ialah masjid bahagian bagi Sibu. Kubah dan menara yang berdiri berasingan mencirikan kompleks solatnya.",
+      "en": "The mosque serves as the division mosque for Sibu. Its dome and separate minaret give two different viewpoints of the main prayer complex.",
+      "zh": "安努尔清真寺是诗巫省清真寺。穹顶与独立宣礼塔构成主礼拜建筑群的两个视觉重点。"
+    },
+    "photoTip": {
+      "ms": "Berhampiran Jalan Masjid, pilih tempat awam yang cukup jauh untuk memuatkan kubah dan menara tanpa melangkah ke jalan.",
+      "en": "Near Jalan Masjid, use a public spot far enough back to include both roof and minaret without stepping into traffic.",
+      "zh": "在 Jalan Masjid 一带选安全的公共位置往后取景，把穹顶与宣礼塔同框。"
+    },
+    "route": {
+      "ms": [
+        "Jalan Masjid",
+        "pandangan kubah dan menara",
+        "pintu pelawat jika dibenarkan"
+      ],
+      "en": [
+        "Jalan Masjid",
+        "view of the dome and minaret",
+        "visitor entrance when permitted"
+      ],
+      "zh": [
+        "Jalan Masjid",
+        "穹顶和宣礼塔视角",
+        "经许可走访客入口"
+      ]
     }
   },
   {
     "slug": "jade-dragon-temple",
     "source": "https://www.visitsibu.com/yu-lung-san-tien-en-si-temple-jade-dragon-temple/",
     "photo": "https://commons.wikimedia.org/wiki/File:Paifang_at_Jade_Dragon_Temple.jpg",
-    "query": "Yu Lung San Tien En Si Jade Dragon Temple, Sibu, Sarawak",
+    "query": "Yu Lung San Tian En Temple, Jalan Sibu–Bintulu, Sibu, Sarawak",
     "name": {
       "ms": "Tokong Naga Jed Yu Lung San Tien En Si",
       "en": "Yu Lung San Tien En Si Jade Dragon Temple",
@@ -429,13 +1180,53 @@
       "ms": "Mulakan di gerbang berhias, kemudian lihat halaman dan ukiran naga dalam perjalanan ke dewan. Beri laluan kepada orang yang bersembahyang di pintu masuk.",
       "en": "Start beneath the ornamental gateway, then look at the courtyard and dragon carvings on the way to the halls. Give worshippers room at the entrances.",
       "zh": "从牌楼走入，沿院落慢慢看龙纹雕刻和殿堂。殿门附近给礼佛的人留出通道。"
-    }
+    },
+    "access": "town",
+    "background": {
+      "ms": "Kompleks ini tersusun daripada gerbang, halaman dan dewan. Lihat gerbang berhias dan ukiran naga sebelum memasuki kawasan ibadat.",
+      "en": "The complex is laid out as a sequence of gates, courtyards and halls. The ornamental gateway and dragon carvings are best seen before moving into the worship areas.",
+      "zh": "天恩寺以牌楼、院落、殿堂逐层展开。进入祭拜区之前，可以先看牌楼和石刻龙纹。"
+    },
+    "photoTip": {
+      "ms": "Gunakan halaman hadapan untuk merakam gerbang dari tengah. Beralih ke tepi untuk ukiran dan elakkan menghalang laluan tengah.",
+      "en": "Use the forecourt for a centred view of the gate. Move to the side for carvings and avoid blocking the centre aisle.",
+      "zh": "在前场正中拍牌楼，拍龙纹时移到侧边，别挡住中间通道。"
+    },
+    "route": {
+      "ms": [
+        "Gerbang berhias",
+        "halaman dan ukiran naga",
+        "dewan yang dibuka"
+      ],
+      "en": [
+        "Decorated gateway",
+        "courtyard and dragon carvings",
+        "open halls"
+      ],
+      "zh": [
+        "装饰牌楼",
+        "庭院和龙纹石刻",
+        "开放殿堂"
+      ]
+    },
+    "extraPhotos": [
+      {
+        "path": "/gallery/nearby/jade-dragon-temple-view.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Chinese_style_temple_at_Jade_Dragon_Temple.jpg",
+        "credit": "Wikimedia Commons",
+        "alt": {
+          "ms": "Dewan tokong",
+          "en": "Temple hall",
+          "zh": "天恩寺殿堂"
+        }
+      }
+    ]
   },
   {
     "slug": "permai-lake-garden",
     "source": "https://smc.gov.my/web/subpage/news_view/1095",
     "photo": "https://commons.wikimedia.org/wiki/File:Permai_Lake_Garden%2C_Sibu.jpg",
-    "query": "Permai Lake Garden Sibu, Sibu, Sarawak",
+    "query": "Permai Lake Garden, Jalan Permai, Sibu, Sarawak",
     "name": {
       "ms": "Taman Tasik Permai Sibu",
       "en": "Permai Lake Garden Sibu",
@@ -445,13 +1236,53 @@
       "ms": "Mulakan di laluan pejalan kaki tepi tasik dari Jalan Permai. Taman ini juga mempunyai laluan basikal, jadi perhatikan papan tanda sebelum bergerak.",
       "en": "Start on the lakeside walking trail off Jalan Permai. The park also has a cycle track, so look for the path signs before setting off.",
       "zh": "从 Jalan Permai 进入，沿湖边步行道走。园里另有自行车道，出发时看清路标。"
-    }
+    },
+    "access": "trail",
+    "background": {
+      "ms": "Majlis membuka laluan berjalan dan berbasikal yang dinaik taraf pada 2024. Tasik menjadi tumpuan taman awam untuk pejalan kaki dan penunggang basikal.",
+      "en": "The council opened upgraded walking and cycling routes in 2024. The lake anchors a public park where the paths serve walkers and cyclists.",
+      "zh": "市议会于2024年启用升级后的步道和自行车道。湖面是公园的核心，步行和骑行使用各自标识的路线。"
+    },
+    "photoTip": {
+      "ms": "Ambil gambar tasik dari laluan pejalan kaki yang lebar atau selekoh. Pastikan laluan basikal lapang.",
+      "en": "Photograph the lake from a wide walking section or path bend. Keep the cycle lane clear.",
+      "zh": "从宽一些的步道或园路转弯处拍湖面，避免站进自行车道。"
+    },
+    "route": {
+      "ms": [
+        "Pintu dari Jalan Permai",
+        "laluan pejalan kaki tepi tasik",
+        "kembali ke pintu taman"
+      ],
+      "en": [
+        "Jalan Permai entrance",
+        "lakeside walking path",
+        "return to the park entrance"
+      ],
+      "zh": [
+        "Jalan Permai 入口",
+        "湖边步道",
+        "返回入口"
+      ]
+    },
+    "extraPhotos": [
+      {
+        "path": "/gallery/nearby/permai-lake-garden-view.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Jogging_track_at_Permai_Lake_Garden.jpg",
+        "credit": "Wikimedia Commons",
+        "alt": {
+          "ms": "Laluan di taman tasik",
+          "en": "Lake garden walking path",
+          "zh": "湖滨公园步道"
+        }
+      }
+    ]
   },
   {
     "slug": "sri-maha-mariamman-temple",
     "source": "https://commons.wikimedia.org/wiki/File:Sri_Maha_Mariamman_Temple%2C_Sibu%2C_Sarawak%2C_Malaysia.jpg",
     "photo": "https://commons.wikimedia.org/wiki/File:Sri_Maha_Mariamman_Temple%2C_Sibu%2C_Sarawak%2C_Malaysia.jpg",
-    "query": "Sri Maha Mariamman Temple Sibu, Sibu, Sarawak",
+    "query": "Sri Maha Mariamman Temple, Jalan Orchid, Sibu, Sarawak",
     "name": {
       "ms": "Kuil Sri Maha Mariamman Sibu",
       "en": "Sri Maha Mariamman Temple Sibu",
@@ -461,13 +1292,54 @@
       "ms": "Perhatikan arca berwarna-warni di pintu kuil. Tanya tentang tempat menyimpan kasut dan peraturan foto sebelum masuk ke ruang ibadat.",
       "en": "Look for the colourful figures on the temple entrance. Ask about shoe storage and photography before going into the worship area.",
       "zh": "先看庙门上色彩鲜明的神像。进入祭拜区前询问鞋子放在哪里，以及能否拍照。"
-    }
+    },
+    "access": "town",
+    "background": {
+      "ms": "Tempat ibadat komuniti Hindu ini bermula pada 1920, berpindah pada 1971 dan dibina semula sebagai kuil sekarang. Bandingkan hiasan pintu dengan ruang ibadat di dalam.",
+      "en": "The Hindu community’s place of worship began in 1920, relocated in 1971 and was rebuilt as the present temple. Compare the entrance decoration with the quieter prayer space.",
+      "zh": "当地印度教礼拜场所始于1920年，1971年迁址，后来重建为现有庙宇。可由门面装饰看起，再留意礼拜空间的变化。"
+    },
+    "photoTip": {
+      "ms": "Minta izin sebelum merakam orang yang beribadat atau ruang dalam. Gunakan laluan awam untuk merakam pintu jika dibenarkan.",
+      "en": "Ask before photographing worshippers or the interior. Use the public approach to frame the entrance where permitted.",
+      "zh": "拍礼拜者或室内前先问管理人员。要拍大门，可在允许拍摄的公共通道取景。"
+    },
+    "route": {
+      "ms": [
+        "Pintu kuil",
+        "hiasan muka bangunan",
+        "ruang ibadat jika dibenarkan"
+      ],
+      "en": [
+        "Temple gate",
+        "façade decoration",
+        "prayer space if access is permitted"
+      ],
+      "zh": [
+        "庙门",
+        "门面装饰",
+        "经许可参观礼拜空间"
+      ]
+    },
+    "guideSource": "https://www.thestar.com.my/news/nation/2025/07/23/decades-of-faith-and-hard-work-transform-sibus-hindu-temple",
+    "extraPhotos": [
+      {
+        "path": "/gallery/nearby/sri-maha-mariamman-temple-view.jpg",
+        "source": "https://www.thestar.com.my/news/nation/2025/07/23/decades-of-faith-and-hard-work-transform-sibus-hindu-temple",
+        "credit": "The Star",
+        "alt": {
+          "ms": "Bahagian luar kuil baharu pada 2025",
+          "en": "Exterior of the new temple in 2025",
+          "zh": "2025年新庙外观"
+        }
+      }
+    ]
   },
   {
     "slug": "masland-methodist-church",
     "source": "https://commons.wikimedia.org/wiki/File:Masland_Methodist_Church%2C_Sibu.JPG",
     "photo": "https://commons.wikimedia.org/wiki/File:Masland_Methodist_Church%2C_Sibu.JPG",
-    "query": "Masland Methodist Church Sibu, Sibu, Sarawak",
+    "query": "Masland Methodist Church, 20 Jalan Pulau, Sibu, Sarawak",
     "name": {
       "ms": "Gereja Methodist Masland Sibu",
       "en": "Masland Methodist Church Sibu",
@@ -477,6 +1349,34 @@
       "ms": "Lihat muka hadapan gereja dari Jalan Pulau, kemudian cari tempat awam untuk mengambil gambar dari sudut lebih luas. Semak jadual gereja jika mahu menyertai ibadat.",
       "en": "Look at the church façade from Jalan Pulau, then cross to a public vantage point for a wider composition. Check the church schedule if you want to attend worship.",
       "zh": "从 Jalan Pulau 看教堂正面，再找公共位置拍更宽的取景。想参加礼拜时先查教会安排。"
+    },
+    "access": "walk",
+    "background": {
+      "ms": "Jemaah ini berakar daripada gereja yang diasaskan Hoover pada 1905. Muka bangunan kini dan dataran bersebelahan mengaitkan jemaah aktif dengan sejarah Methodist di Sibu.",
+      "en": "The congregation traces its roots to the church Hoover established in 1905. The present façade and adjacent square link an active parish with the city’s Methodist history.",
+      "zh": "福源堂的历史可追溯到胡佛牧师1905年建立的教堂。现有建筑与旁边的纪念广场，让人在仍有礼拜活动的场所看见诗巫卫理公会历史。"
+    },
+    "photoTip": {
+      "ms": "Gunakan ruang awam di seberang laluan untuk merakam keseluruhan muka gereja. Elakkan menghalang pintu masuk ibadat.",
+      "en": "Use a public vantage point across the approach for a full-height photograph of the façade. Stay clear of the worship entrance.",
+      "zh": "从对面的公共位置拍完整立面，避开礼拜入口。"
+    },
+    "route": {
+      "ms": [
+        "Jalan Pulau",
+        "muka gereja",
+        "Dataran Memorial Hoover"
+      ],
+      "en": [
+        "Jalan Pulau",
+        "church frontage",
+        "Hoover Memorial Square"
+      ],
+      "zh": [
+        "Jalan Pulau",
+        "福源堂正面",
+        "胡佛纪念广场"
+      ]
     }
   },
   {
@@ -493,6 +1393,34 @@
       "ms": "Rancang persinggahan ini mengikut acara dan semak jadual perlawanan atau acara sebelum bertolak. Gunakan pintu masuk stadium sebagai titik turun penumpang.",
       "en": "Plan this as an event stop and check the match or event schedule before travelling. Use the stadium entrance in your map app to plan a drop-off.",
       "zh": "想看比赛或参加活动，出发前先查场次。打车时把体育场入口设成下车点。"
+    },
+    "access": "town",
+    "background": {
+      "ms": "Stadium ini ialah venue olahraga di bawah Perbadanan Sukan Sarawak. Trek dan ruang penonton menunjukkan cara venue digunakan ketika pertandingan.",
+      "en": "The stadium is an athletics venue under Sarawak Sports Corporation. The track and spectator areas help explain how the venue is used on meet days.",
+      "zh": "敦再迪体育场是砂拉越体育机构管理的田径场馆。跑道和看台可帮助理解赛事时运动员与观众的动线。"
+    },
+    "photoTip": {
+      "ms": "Pada hari acara, gunakan kawasan penonton untuk merakam trek dan tempat duduk. Ikuti arahan akses penganjur.",
+      "en": "On event days use the designated spectator area for a track-and-stand view. Follow the organisers’ access instructions.",
+      "zh": "有赛事时，从指定观众区把跑道和看台同框，按主办方指示进出。"
+    },
+    "route": {
+      "ms": [
+        "Pintu stadium",
+        "pemeriksaan tiket jika ada",
+        "kawasan penonton"
+      ],
+      "en": [
+        "Stadium entrance",
+        "ticket check if required",
+        "spectator area"
+      ],
+      "zh": [
+        "体育场入口",
+        "按活动要求验票",
+        "指定观众区"
+      ]
     }
   }
 ]
