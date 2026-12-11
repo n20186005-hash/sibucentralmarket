@@ -988,9 +988,9 @@
       "zh": "武吉利马自然保护区"
     },
     "experience": {
-      "ms": "Bermula dari pintu rizab, ikut denai hutan dan berpatah balik sebelum hari gelap. Bawa air dan kasut bertapak cengkaman untuk bahagian lembap.",
-      "en": "Start at the reserve entrance, follow the forest trail and turn back before daylight fades. Bring water and shoes with grip for damp sections.",
-      "zh": "从保护区入口走森林步道，天色暗下来前折返。带水，湿滑路段穿防滑鞋。"
+      "ms": "Mulakan di pusat pelawat dan pilih laluan terbuka. Fasa pertama menyediakan laluan 600 meter dan 2 kilometer yang menghubungkan pintu selatan dan utara. Patuhi penutupan rangkaian denai lama.",
+      "en": "Start at the visitor centre and choose an open trail. Phase 1 includes a 600-metre trail and a 2-kilometre route connecting the south and north entrances. Follow closure signs for the old trails.",
+      "zh": "先到游客中心，再选开放步道。第一期包含600米步道，以及连接南北入口的2公里路线。旧步道封闭区请绕开。"
     },
     "access": "trail",
     "background": {
@@ -1005,19 +1005,19 @@
     },
     "route": {
       "ms": [
-        "Pintu rizab",
-        "laluan papan",
-        "berpatah balik melalui laluan yang sama"
+        "Pusat pelawat dan peta laluan",
+        "Laluan yang dibuka bertanda 600 meter atau 2 kilometer",
+        "Pintu keluar dan tempat pengambilan yang dirancang"
       ],
       "en": [
-        "Reserve entrance",
-        "raised boardwalk",
-        "return along the same trail"
+        "Visitor centre and trail map",
+        "Open 600-metre or 2-kilometre route",
+        "Exit and planned pickup point"
       ],
       "zh": [
-        "保护区入口",
-        "架高木栈道",
-        "沿原步道折返"
+        "游客中心查看步道图",
+        "走开放的600米或2公里路线",
+        "到计划好的出口及上车点"
       ]
     },
     "extraPhotos": [
@@ -1031,7 +1031,8 @@
           "zh": "自然保护区入口"
         }
       }
-    ]
+    ],
+    "guideSource": "https://dayakdaily.com/swak-forestry-corporation-clarifies-old-bukit-lima-trail-closed-for-months-upgrading-works-to-begin-in-2027/"
   },
   {
     "slug": "durin-bridge",

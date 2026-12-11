@@ -1,4 +1,5 @@
 ---
+import { visitDetails, visitKinds, visitorAdvice } from '@/i18n/nearby-visitor';
 import { nearbyGuideCopy } from '@/i18n/nearby-copy';
 import { nearbyRatings } from '@/i18n/nearby-ratings';
 import { nearbyFacts } from '@/i18n/nearby-facts';
@@ -25,12 +26,28 @@ const guide = nearbyGuideCopy[locale];
 const access = place.access as keyof typeof guide.transport;
 const approach = guide.transport[access];
 const background = place.background[locale];
+const sentenceEnd = background.search(/[.!?](?= |$)|[。！？]/u);
+const story = sentenceEnd < 0 ? background : background.slice(0, sentenceEnd + 1);
+const hallmark = sentenceEnd < 0 ? place.route[locale].at(-1) : background.slice(sentenceEnd + 1).trim();
+const kind = visitKinds[place.slug] ?? 'public';
+const advice = visitorAdvice[kind];
+const details = visitDetails[place.slug];
+const hours = details?.hours?.[locale] ?? advice.hours[locale];
+const fee = details?.fee?.[locale] ?? advice.fee[locale];
+const address = [facts?.address, 'Sibu, Sarawak'].filter(Boolean).join(', ');
 const photoTip = place.photoTip[locale];
 const about = locale === 'zh' ? `${guide.about}${name}` : `${guide.about} ${name}`;
 const mapLabel = locale === 'zh' ? `在 Google 地图查看${name}` : `${guide.map} ${name}`;
 const copy = {
   ms: {
-    facts: 'Maklumat lawatan', location: 'Lokasi',
+    facts: 'Maklumat lawatan', location: 'Lokasi', highlights: 'Ciri utama',
+    hours: 'Waktu lawatan', fee: 'Tiket dan kos', history: 'Sejarah dan pengalaman',
+    notes: 'Perkara yang perlu diketahui', stay: 'Cadangan penginapan', directions: 'Alamat dan peta',
+    feeQuestion: 'Apakah kos yang perlu saya sediakan?', hoursQuestion: 'Bilakah waktu yang sesuai untuk datang?',
+    preparationQuestion: 'Apakah yang perlu saya sediakan sebelum tiba?',
+    stayTown: 'Pilih penginapan di pusat bandar jika mahu menggabungkan pasar, kedai lama dan tebing sungai dalam satu perjalanan.',
+    stayOut: 'Jika bermalam di pusat bandar Sibu, jadualkan tarikan ini sebagai perjalanan berasingan dan atur pengangkutan balik sebelum bertolak.',
+    stayHost: 'Untuk bermalam di rumah panjang, tempah dengan program inap desa sebelum bertolak. Jika hanya datang sehari, pilih pangkalan di pusat bandar Sibu.',
     reviewCount: (count: string) => `${count} ulasan`,
     sourceChecked: 'Sumber disemak', via: 'melalui',
     reviews: 'Ulasan pelawat', reviewLink: 'Lihat penilaian dan ulasan di Google Maps',
@@ -40,7 +57,14 @@ const copy = {
     marketAnswer: 'Mulakan dengan panduan pasar untuk merancang persinggahan anda, kemudian semak laluan perjalanan ke tarikan ini pada peta.',
   },
   en: {
-    facts: 'Visitor information', location: 'Location',
+    facts: 'Visitor information', location: 'Location', highlights: 'What stands out',
+    hours: 'Opening and visiting hours', fee: 'Admission and costs', history: 'History and experience',
+    notes: 'Before you visit', stay: 'Where to stay', directions: 'Address and map',
+    feeQuestion: 'What costs should I plan for?', hoursQuestion: 'When should I visit?',
+    preparationQuestion: 'What should I do before arriving?',
+    stayTown: 'Stay in central Sibu if you want to combine the market, old shophouses and waterfront on the same trip.',
+    stayOut: 'If you are based in central Sibu, set aside a separate outing for this stop and plan your ride back before leaving.',
+    stayHost: 'For an overnight longhouse visit, arrange accommodation through the homestay programme. For a day trip, central Sibu makes a practical base.',
     reviewCount: (count: string) => `${count} reviews`,
     sourceChecked: 'Source checked', via: 'via',
     reviews: 'Visitor reviews', reviewLink: 'See ratings and reviews on Google Maps',
@@ -50,7 +74,14 @@ const copy = {
     marketAnswer: 'Start with the market guide to plan your first stop, then use this attraction’s map to check the route between the two.',
   },
   zh: {
-    facts: '游览信息', location: '位置',
+    facts: '基础信息', location: '地址', highlights: '景区特色',
+    hours: '开放时间', fee: '门票与费用', history: '历史与游览体验',
+    notes: '游览须知', stay: '住宿建议', directions: '交通指南与地图',
+    feeQuestion: '需要准备哪些费用？', hoursQuestion: '什么时候去合适？',
+    preparationQuestion: '到访前要做哪些准备？',
+    stayTown: '想把中央市场、老店屋和滨江步道安排在同一趟行程，可住在诗巫市中心。',
+    stayOut: '住在诗巫市中心时，可以单独留出一段行程来这里，出发前顺便安排好返程。',
+    stayHost: '想在长屋过夜，出发前通过民宿计划预约。只安排一日游时，可住在诗巫市中心。',
     reviewCount: (count: string) => `${count} 则评价`,
     sourceChecked: '资料查阅日期', via: '经由',
     reviews: '游客评价', reviewLink: '在 Google 地图查看评分与评价',
@@ -60,6 +91,10 @@ const copy = {
     marketAnswer: '先看中央市场指南安排第一站，再用本页地图查看两地之间的路线。',
   },
 }[locale];
+const stay = kind === 'host' ? copy.stayHost : access === 'walk' ? copy.stayTown : copy.stayOut;
+const management = facts?.operator;
+const photoCredit = new URL(place.photo).hostname === 'commons.wikimedia.org' ? 'Wikimedia Commons' : 'Visit Sibu';
+const score = rating ? `${rating.score.toLocaleString(numberLocale, { minimumFractionDigits: 1 })}/5 · ${copy.reviewCount(rating.count.toLocaleString(numberLocale))}` : undefined;
 ---
 <BaseLayout locale={locale} canonical={nearbyPath(place)} title={summary} description={experience} image={preview} imageAlt={preview ? name : undefined} marketDetails={false}>
   <script type="application/ld+json" is:inline set:html={JSON.stringify(nearbySchema(place, locale))}></script>
@@ -68,30 +103,37 @@ const copy = {
       <div class="hero-text container">
         <p class="section-eyebrow">{nearbyLabel[locale]}</p>
         <h1>{name}</h1>
-        <p class="section-desc">{facts?.address ?? "Sibu, Sarawak"}</p>
+        <p class="section-desc">{story}</p>
+        <p class="section-desc">{hours}</p>
+        {score ? <p><a href="#reviews">{score}</a></p> : <p><a href="#reviews">{copy.reviews}</a></p>}
         <a class="btn-primary" href={map}>{mapLabel}</a>
       </div>
     </header>
+
     <section class="section container">
       <h2 class="section-title">{about}</h2>
-      {facts?.operator && (
+      {management && (
         <p class="section-desc">
-          <strong>{guide.roles[facts.operator.role ?? 'management']} </strong>
-          <a href={facts.operator.url}>{facts.operator.name[locale]}</a>
+          <strong>{guide.roles[management.role ?? 'management']} </strong>
+          <a href={management.url}>{management.name[locale]}</a>
         </p>
       )}
-      <p class="section-desc">{background}</p>
-      <div class="card mt-6" aria-label={copy.facts}>
-        <p class="card-title">{copy.location}</p>
-        <p class="card-text">{facts?.address ?? name} · Sibu, Sarawak</p>
-
-        <a href={place.source}>{copy.source}</a>
-        {place.guideSource && <p class="mt-2"><a href={place.guideSource}>{copy.storySource}</a></p>}
-      </div>
+      <p class="section-desc">{experience}</p>
       <figure class="mt-6">
         <img class="h-auto max-w-full rounded-xl" src={image} alt={facts?.archivalPhoto ? `${name} · ${copy.archivalPhoto}` : name} decoding="async" />
-        <figcaption><a href={place.photo}>{facts?.archivalPhoto ? copy.archivalPhoto : copy.photo} · {new URL(place.photo).hostname === 'commons.wikimedia.org' ? 'Wikimedia Commons' : 'Visit Sibu'}</a></figcaption>
+        <figcaption><a href={place.photo}>{facts?.archivalPhoto ? copy.archivalPhoto : copy.photo} · {photoCredit}</a></figcaption>
       </figure>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">{copy.visit}</h2>
+      <p class="section-desc">{advice.note[locale]}</p>
+      <p class="topic-back"><a href="#route">{guide.walk} →</a></p>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">{copy.highlights}</h2>
+      <p class="section-desc">{hallmark}</p>
       {place.extraPhotos?.map((photo) => (
         <figure class="mt-6">
           <img class="h-auto max-w-full rounded-xl" src={photo.path} alt={photo.alt[locale]} loading="lazy" decoding="async" />
@@ -99,33 +141,76 @@ const copy = {
         </figure>
       ))}
     </section>
+
     <section class="section container">
-      <h2 class="section-title">{copy.visit}</h2>
-      <p class="section-desc">{experience}</p>
+      <h2 class="section-title">{copy.facts}</h2>
+      <div class="card overflow-x-auto">
+        <table class="w-full text-left">
+          <tbody>
+            <tr><th scope="row" class="p-2">{copy.location}</th><td class="p-2">{address}</td></tr>
+            {management && <tr>
+              <th scope="row" class="p-2">{guide.roles[management.role ?? 'management']}</th>
+              <td class="p-2"><a href={management.url}>{management.name[locale]}</a></td>
+            </tr>}
+            <tr><th scope="row" class="p-2">{copy.hours}</th><td class="p-2"><a href="#hours">{hours}</a></td></tr>
+            <tr><th scope="row" class="p-2">{copy.fee}</th><td class="p-2"><a href="#admission">{fee}</a></td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
-    <section class="section container">
-      <h2 class="section-title">{guide.walk}</h2>
-      <ol class="topic-bullets list-decimal">
-        {place.route[locale].map((stop) => <li>{stop}</li>)}
-      </ol>
+
+    <section class="section container" id="hours">
+      <h2 class="section-title">{copy.hours}</h2>
+      <p class="section-desc">{hours}</p>
+      <a href={details?.hours ? details.source ?? place.source : management?.url ?? map}>{copy.source}</a>
     </section>
+
+    <section class="section container" id="admission">
+      <h2 class="section-title">{copy.fee}</h2>
+      <p class="section-desc">{fee}</p>
+      <a href={details?.fee ? details.source ?? place.source : management?.url ?? map}>{copy.source}</a>
+    </section>
+
     <section class="section container">
       <h2 class="section-title">{guide.access}</h2>
       <p class="section-desc">{approach}</p>
       <a href={map}>{mapLabel}</a>
     </section>
+
+    <section class="section container">
+      <h2 class="section-title">{copy.history}</h2>
+      <p class="section-desc">{background}</p>
+      <a href={place.guideSource ?? place.source}>{copy.storySource}</a>
+      {place.guideSource && <p class="topic-back"><a href={place.source}>{copy.source}</a></p>}
+    </section>
+
+    <section class="section container" id="route">
+      <h2 class="section-title">{guide.walk}</h2>
+      <ol class="list-decimal space-y-2 pl-6">
+        {place.route[locale].map((stop) => <li>{stop}</li>)}
+      </ol>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">{copy.notes}</h2>
+      <p class="section-desc">{advice.note[locale]}</p>
+    </section>
+
     <section class="section container">
       <h2 class="section-title">{guide.photoSpots}</h2>
       <p class="section-desc">{photoTip}</p>
     </section>
+
     <section class="section container">
+      <h2 class="section-title">{copy.stay}</h2>
+      <p class="section-desc">{stay}</p>
+    </section>
+
+    <section class="section container" id="reviews">
       <h2 class="section-title">{copy.reviews}</h2>
       {rating && (
         <div class="card mb-4">
-          <p class="card-title">
-            {rating.score.toLocaleString(numberLocale, { minimumFractionDigits: 1 })}/5
-            · {copy.reviewCount(rating.count.toLocaleString(numberLocale))}
-          </p>
+          <p class="card-title">{score}</p>
           <p class="card-text">
             <a href={rating.url}>{rating.platform}{rating.via && ` · ${copy.via} ${rating.via}`}</a>
             {' · '}{copy.sourceChecked} <time datetime={rating.checked}>{rating.checked}</time>
@@ -134,29 +219,32 @@ const copy = {
       )}
       <a href={map}>{copy.reviewLink}</a>
     </section>
+
+    <section class="section container">
+      <h2 class="section-title">{copy.directions}</h2>
+      <p class="section-desc">{name} · {address}</p>
+      <a href={map}>{mapLabel}</a>
+    </section>
+
     <section class="section container">
       <h2 class="section-title">{copy.faq}</h2>
       <div class="faq">
-        <details class="faq-item">
-          <summary>{guide.why}</summary>
-          <p>{experience}</p>
-        </details>
-        <details class="faq-item">
-          <summary>{guide.photoQuestion}</summary>
-          <p>{photoTip}</p>
-        </details>
-        <details class="faq-item">
-          <summary>{copy.locationQuestion}</summary>
-          <p>{facts?.address ?? name} · Sibu, Sarawak · <a href={map}>{mapLabel}</a></p>
-        </details>
-        <details class="faq-item">
-          <summary>{copy.reviewQuestion}</summary>
-          <p><a href={map}>{copy.reviewLink}</a></p>
-        </details>
-        <details class="faq-item">
-          <summary>{copy.marketQuestion}</summary>
-          <p><a href={localePath(locale)}>{copy.marketAnswer}</a></p>
-        </details>
+        {[
+          { question: copy.hoursQuestion, answer: hours },
+          { question: copy.feeQuestion, answer: fee },
+          { question: copy.preparationQuestion, answer: advice.note[locale] },
+          { question: guide.why, answer: experience },
+          { question: guide.photoQuestion, answer: photoTip },
+          { question: copy.locationQuestion, answer: address, url: map, label: mapLabel },
+          { question: copy.reviewQuestion, answer: score, url: map, label: copy.reviewLink },
+          { question: copy.marketQuestion, answer: approach, url: localePath(locale), label: copy.marketAnswer },
+        ].map(({ question, answer, url, label }) => (
+          <details class="faq-item">
+            <summary>{question}</summary>
+            {answer && <p>{answer}</p>}
+            {url && <p><a href={url}>{label}</a></p>}
+          </details>
+        ))}
       </div>
       <p class="topic-back"><a href={localePath(locale, '/nearby/')}>{nearbyLabel[locale]} →</a></p>
     </section>
