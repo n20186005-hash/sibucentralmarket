@@ -1,6 +1,8 @@
 ---
+import { SITE } from '@/consts';
+import NearbyLinks from '@/components/NearbyLinks.astro';
 import { UI } from '@/i18n/ui';
-import { type Locale, localePath } from '@/i18n/config';
+import { type Locale, LOCALE_META, localePath } from '@/i18n/config';
 import { TOPIC_IDS, TOPIC_SLUGS, TOPICS, type TopicContent, type TopicId } from '@/i18n/topics';
 import { buildTopicSchemas } from '@/lib/schema';
 
@@ -30,13 +32,21 @@ const updatedLabel: Record<Locale, string> = {
   zh: '更新于',
 };
 
+const marketInfo = {
+  ms: { title: 'Maklumat Pasar Sentral Sibu', operator: 'Pengurusan pasar', address: 'Alamat', hours: 'Waktu di Google Maps', directions: 'Peta dan ulasan Google', transport: 'Dari terminal bot ekspres di seberang Jalan Channel, gunakan lintasan pejalan kaki untuk ke pasar.' },
+  en: { title: 'Sibu Central Market visitor information', operator: 'Market management', address: 'Address', hours: 'Hours listed on Google Maps', directions: 'Google map and reviews', transport: 'From the express boat terminal across Jalan Channel, use the pedestrian crossing to reach the market.' },
+  zh: { title: '诗巫中央市场基本信息', operator: '市场管理方', address: '地址', hours: 'Google 地图所列营业时间', directions: 'Google 地图与游客评价', transport: '从 Jalan Channel 对面的快艇客运码头出发，经行人过街处到市场。' },
+}[locale];
+
+const reviewCount = SITE.reviewCount.toLocaleString(LOCALE_META[locale].numberLocale);
+
 const otherTopics = TOPIC_IDS.filter((id) => id !== topicId);
 ---
 
-{schemas.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}
+{schemas.map((schema) => <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />)}
 
 <article class="topic-page">
-  <header class="hero">
+  <header class="hero" id="hero">
     <div class="hero-text container">
       <p class="section-eyebrow">{content.kicker}</p>
       <h1>{content.h1}</h1>
@@ -44,6 +54,30 @@ const otherTopics = TOPIC_IDS.filter((id) => id !== topicId);
       <p class="topic-updated">{updatedLabel[locale]}: {content.updated}</p>
     </div>
   </header>
+
+  <section class="section container">
+    <h2 class="section-title">{marketInfo.title}</h2>
+    <dl class="card-grid facts-grid">
+      <div class="card">
+        <dt class="card-title">{marketInfo.operator}</dt>
+        <dd><a href="https://smc.gov.my/">Majlis Perbandaran Sibu</a></dd>
+      </div>
+      <div class="card">
+        <dt class="card-title">{marketInfo.address}</dt>
+        <dd>{SITE.address}</dd>
+        <dd>{marketInfo.transport}</dd>
+      </div>
+      <div class="card">
+        <dt class="card-title">{marketInfo.hours}</dt>
+        <dd>{SITE.openingHours.opens}–{SITE.openingHours.closes}</dd>
+        <dd><a href={`${localePath(locale)}#semakan`}>{UI[locale].hero.openHours}</a></dd>
+      </div>
+      <div class="card">
+        <dt class="card-title"><a href={SITE.mapsUrl}>{marketInfo.directions}</a></dt>
+        <dd>{SITE.ratingValue.toFixed(1)}/5 · {reviewCount} {UI[locale].hero.ratingSuffix}</dd>
+      </div>
+    </dl>
+  </section>
 
   {
     content.facts.length > 0 && (
@@ -76,7 +110,7 @@ const otherTopics = TOPIC_IDS.filter((id) => id !== topicId);
   }
 
   <section class="section container">
-    <h2 class="section-title">{UI[locale].faq.title}</h2>
+    <h2 class="section-title">{UI[locale].sections.faq.title}</h2>
     <div class="faq">
       {
         content.faqs.map((f) => (
@@ -101,6 +135,7 @@ const otherTopics = TOPIC_IDS.filter((id) => id !== topicId);
         ))
       }
     </div>
-    <p class="topic-back"><a href={localePath(locale, '/')}>{homeLabel} →</a></p>
+    <p class="topic-back"><a href={localePath(locale, '/')}>{homeLabel[locale]} →</a></p>
   </section>
+  <NearbyLinks locale={locale} />
 </article>

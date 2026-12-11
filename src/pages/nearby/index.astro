@@ -1,0 +1,8 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import NearbyLinks from '@/components/NearbyLinks.astro';
+import { nearbyLabel } from '@/i18n/nearby';
+---
+<BaseLayout locale="ms" canonical="/nearby/" title={nearbyLabel.ms} description={nearbyLabel.ms} marketDetails={false}>
+  <div id="hero"><NearbyLinks locale="ms" directory /></div>
+</BaseLayout>

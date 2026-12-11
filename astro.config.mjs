@@ -12,7 +12,16 @@ if (SITE_URL) {
     sitemap({
       changefreq: 'monthly',
       filter: page => !/\/404(?:\.html|\/)?$/.test(page),
-      serialize(item) { item.links=[{lang:'ms-MY',url:SITE_URL+'/'},{lang:'en',url:SITE_URL+'/en/'},{lang:'zh-Hans',url:SITE_URL+'/zh/'},{lang:'x-default',url:SITE_URL+'/'}]; return item; },
+      serialize(item) {
+        const path = new URL(item.url).pathname.replace(/^\/(?:en|zh)(?=\/|$)/, '') || '/';
+        item.links = [
+          { lang: 'ms-MY', url: SITE_URL + path },
+          { lang: 'en', url: SITE_URL + '/en' + path },
+          { lang: 'zh-Hans', url: SITE_URL + '/zh' + path },
+          { lang: 'x-default', url: SITE_URL + path },
+        ];
+        return item;
+      },
       priority: 0.7,
       // 三语站点：在 sitemap-index 中为每种语言输出 xhtml:link 互指
       i18n: {

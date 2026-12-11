@@ -3,11 +3,12 @@ import { SITE } from '@/consts';
 import { LOCALES, LOCALE_META, localePath, type Locale } from '@/i18n/config';
 import { UI } from '@/i18n/ui';
 
-type Props = { locale: Locale };
-const { locale } = Astro.props;
+type Props = { locale: Locale; canonical?: string };
+const { locale, canonical = '/' } = Astro.props;
 
 const nav = UI[locale].nav;
 const home = localePath(locale);
+const sectionPrefix = canonical === '/' ? '' : home;
 ---
 
 <header id="atas" class="sticky top-0 z-40 border-b border-rajang-100/60 bg-swan-50/85 backdrop-blur">
@@ -20,7 +21,7 @@ const home = localePath(locale);
         {nav.map((s) => (
           <li>
             <a
-              href={`#${s.id}`}
+              href={`${sectionPrefix}#${s.id}`}
               class="rounded-lg px-2.5 py-1.5 text-rajang-700 hover:bg-rajang-100 hover:text-rajang-900 transition"
             >
               {s.label}
@@ -34,7 +35,7 @@ const home = localePath(locale);
         {LOCALES.map((l) => (
           <li>
             <a
-              href={localePath(l)}
+              href={localePath(l, canonical)}
               hreflang={LOCALE_META[l].hreflang}
               rel="alternate"
               aria-current={l === locale ? 'page' : undefined}
@@ -49,7 +50,7 @@ const home = localePath(locale);
           </li>
         ))}
       </ul>
-      <a href="#info-penting" class="btn-primary hidden sm:inline-flex">
+      <a href={`${sectionPrefix}#info-penting`} class="btn-primary hidden sm:inline-flex">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg>
         {UI[locale].ctaButton}
       </a>
@@ -61,7 +62,7 @@ const home = localePath(locale);
           <ul class="flex flex-col gap-0.5 text-sm font-medium">
             {nav.map((s) => (
               <li>
-                <a href={`#${s.id}`} class="block rounded-lg px-3 py-2 text-rajang-800 hover:bg-rajang-50">
+                <a href={`${sectionPrefix}#${s.id}`} class="block rounded-lg px-3 py-2 text-rajang-800 hover:bg-rajang-50">
                   {s.label}
                 </a>
               </li>

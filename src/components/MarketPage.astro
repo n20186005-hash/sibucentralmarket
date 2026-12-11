@@ -4,6 +4,7 @@ import { LOCALE_META, type Locale } from '@/i18n/config';
 import { CONTENT } from '@/i18n/content';
 import { checks } from '@/i18n/checks';
 import { UI } from '@/i18n/ui';
+import NearbyLinks from '@/components/NearbyLinks.astro';
 import TopicLinks from '@/components/TopicLinks.astro';
 
 type Props = { locale: Locale };
@@ -634,3 +635,4 @@ const galleryCount = GALLERY.length;
 </section>
 
 <TopicLinks locale={locale} />
+<NearbyLinks locale={locale} />

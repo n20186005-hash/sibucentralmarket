@@ -1,0 +1,26 @@
+---
+import { localePath, type Locale } from '@/i18n/config';
+import { nearbyLabel, nearbyPath, places } from '@/i18n/nearby';
+
+interface Props {
+  locale: Locale;
+  directory?: boolean;
+}
+
+const { locale, directory = false } = Astro.props;
+const featured = ['rejang-esplanade-sibu-waterfront', 'tua-pek-kong-temple', 'sibu-heritage-centre'];
+const links = directory ? places : featured.flatMap((slug) => places.filter((place) => place.slug === slug));
+const all = { ms: 'Lihat semua tarikan', en: 'See all attractions', zh: '查看全部周边景点' };
+---
+<section class="section container" id="nearby">
+  {directory ? <h1 class="section-title">{nearbyLabel[locale]}</h1> : <h2 class="section-title">{nearbyLabel[locale]}</h2>}
+  <div class="card-grid">
+    {links.map((place) => (
+      <a class="card topic-link" href={localePath(locale, nearbyPath(place))}>
+        <p class="card-title">{place.name[locale]}</p>
+        <p class="card-text">{place.experience[locale]}</p>
+      </a>
+    ))}
+  </div>
+  {!directory && <p class="topic-back"><a href={localePath(locale, '/nearby/')}>{all[locale]} →</a></p>}
+</section>
