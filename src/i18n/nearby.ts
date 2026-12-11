@@ -1,3 +1,4 @@
+import { nearbyFacts } from './nearby-facts';
 import places from './nearby-data.json';
 import { absoluteUrl, type Locale } from './config';
 
@@ -30,7 +31,7 @@ export function nearbySchema(place: NearbyPlace, locale: Locale) {
     name: place.name[locale],
     description: place.experience[locale],
     url: absoluteUrl(locale, nearbyPath(place)),
-    image: absoluteUrl('ms', nearbyImage(place)),
+    image: nearbyFacts[place.slug]?.archivalPhoto ? undefined : absoluteUrl('ms', nearbyImage(place)),
     hasMap: nearbyMap(place),
     address: {
       '@type': 'PostalAddress',

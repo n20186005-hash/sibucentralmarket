@@ -1,7 +1,8 @@
 ---
+import { nearbyRatings } from '@/i18n/nearby-ratings';
 import { nearbyFacts } from '@/i18n/nearby-facts';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { localePath, type Locale } from '@/i18n/config';
+import { LOCALE_META, localePath, type Locale } from '@/i18n/config';
 import { nearbyLabel, nearbyImage, nearbyMap, nearbyPath, nearbySchema, type NearbyPlace } from '@/i18n/nearby';
 
 interface Props {
@@ -11,6 +12,8 @@ interface Props {
 
 const { locale, place } = Astro.props;
 const facts = nearbyFacts[place.slug];
+const rating = nearbyRatings[place.slug];
+const numberLocale = LOCALE_META[locale].numberLocale;
 const name = place.name[locale];
 const experience = place.experience[locale];
 const image = nearbyImage(place);
@@ -19,8 +22,11 @@ const map = nearbyMap(place);
 const copy = {
   ms: {
     facts: 'Maklumat lawatan', location: 'Lokasi', operator: 'Pengurusan',
+    roles: { maintenance: 'Penyelenggaraan', parish: 'Gereja atau keuskupan', visits: 'Urusan lawatan', regulator: 'Pihak berkuasa pengangkutan sungai' },
+    reviewCount: (count: string) => `${count} ulasan`,
+    sourceChecked: 'Sumber disemak', via: 'melalui',
     access: 'Cara ke sini', map: 'Buka peta', reviews: 'Ulasan pelawat', reviewLink: 'Lihat penilaian dan ulasan di Google Maps',
-    source: 'Rujukan lawatan', photo: 'Foto lokasi', visit: 'Cadangan lawatan', faq: 'Soalan lazim',
+    source: 'Rujukan lawatan', photo: 'Foto lokasi', archivalPhoto: 'Foto tapak asal', visit: 'Cadangan lawatan', faq: 'Soalan lazim',
     locationQuestion: 'Di manakah lokasi tarikan ini?', reviewQuestion: 'Di manakah saya boleh membaca ulasan?',
     marketQuestion: 'Bagaimanakah saya merancang lawatan dari Pasar Sentral Sibu?',
     marketAnswer: 'Mulakan dengan panduan pasar untuk merancang persinggahan anda, kemudian semak laluan perjalanan ke tarikan ini pada peta.',
@@ -28,8 +34,11 @@ const copy = {
   },
   en: {
     facts: 'Visitor information', location: 'Location', operator: 'Management',
+    roles: { maintenance: 'Maintenance', parish: 'Church or diocese', visits: 'Visit arrangements', regulator: 'River transport authority' },
+    reviewCount: (count: string) => `${count} reviews`,
+    sourceChecked: 'Source checked', via: 'via',
     access: 'Getting there', map: 'Open map', reviews: 'Visitor reviews', reviewLink: 'See ratings and reviews on Google Maps',
-    source: 'Visitor reference', photo: 'Location photo', visit: 'Plan your visit', faq: 'Frequently asked questions',
+    source: 'Visitor reference', photo: 'Location photo', archivalPhoto: 'Photo of the original site', visit: 'Plan your visit', faq: 'Frequently asked questions',
     locationQuestion: 'Where is this attraction?', reviewQuestion: 'Where can I read visitor reviews?',
     marketQuestion: 'How do I plan a visit from Sibu Central Market?',
     marketAnswer: 'Start with the market guide to plan your first stop, then use this attraction’s map to check the route between the two.',
@@ -37,8 +46,11 @@ const copy = {
   },
   zh: {
     facts: '游览信息', location: '位置', operator: '管理方',
+    roles: { maintenance: '维护单位', parish: '教会或教区', visits: '参观接待', regulator: '河运主管部门' },
+    reviewCount: (count: string) => `${count} 则评价`,
+    sourceChecked: '资料查阅日期', via: '经由',
     access: '交通方式', map: '打开地图', reviews: '游客评价', reviewLink: '在 Google 地图查看评分与评价',
-    source: '游览资料', photo: '实景照片', visit: '游览建议', faq: '常见问题',
+    source: '游览资料', photo: '实景照片', archivalPhoto: '旧址照片', visit: '游览建议', faq: '常见问题',
     locationQuestion: '景点在哪里？', reviewQuestion: '在哪里看游客评价？',
     marketQuestion: '怎样从诗巫中央市场安排这段行程？',
     marketAnswer: '先看中央市场指南安排第一站，再用本页地图查看两地之间的路线。',
@@ -46,7 +58,7 @@ const copy = {
   },
 }[locale];
 ---
-<BaseLayout locale={locale} canonical={nearbyPath(place)} title={summary} description={experience} image={image} imageAlt={name} marketDetails={false}>
+<BaseLayout locale={locale} canonical={nearbyPath(place)} title={summary} description={experience} image={facts?.archivalPhoto ? undefined : image} imageAlt={facts?.archivalPhoto ? undefined : name} marketDetails={false}>
   <script type="application/ld+json" is:inline set:html={JSON.stringify(nearbySchema(place, locale))}></script>
   <article class="topic-page">
     <header class="hero" id="hero">
@@ -64,15 +76,15 @@ const copy = {
         <p class="card-text">{facts?.address ?? name} · Sibu, Sarawak</p>
         {facts?.operator && (
           <div class="mt-3">
-            <p class="card-title">{copy.operator}</p>
-            <a href={facts.operator.url}>{facts.operator.name}</a>
+            <p class="card-title">{facts.operator.role ? copy.roles[facts.operator.role] : copy.operator}</p>
+            <a href={facts.operator.url}>{facts.operator.name[locale]}</a>
           </div>
         )}
         <a href={place.source}>{copy.source}</a>
       </div>
       <figure class="mt-6">
-        <img class="h-auto max-w-full rounded-xl" src={image} alt={name} decoding="async" />
-        <figcaption><a href={place.photo}>{copy.photo} · {new URL(place.photo).hostname === 'commons.wikimedia.org' ? 'Wikimedia Commons' : 'Visit Sibu'}</a></figcaption>
+        <img class="h-auto max-w-full rounded-xl" src={image} alt={facts?.archivalPhoto ? `${name} · ${copy.archivalPhoto}` : name} decoding="async" />
+        <figcaption><a href={place.photo}>{facts?.archivalPhoto ? copy.archivalPhoto : copy.photo} · {new URL(place.photo).hostname === 'commons.wikimedia.org' ? 'Wikimedia Commons' : 'Visit Sibu'}</a></figcaption>
       </figure>
     </section>
     <section class="section container">
@@ -86,6 +98,18 @@ const copy = {
     </section>
     <section class="section container">
       <h2 class="section-title">{copy.reviews}</h2>
+      {rating && (
+        <div class="card mb-4">
+          <p class="card-title">
+            {rating.score.toLocaleString(numberLocale, { minimumFractionDigits: 1 })}/5
+            · {copy.reviewCount(rating.count.toLocaleString(numberLocale))}
+          </p>
+          <p class="card-text">
+            <a href={rating.url}>{rating.platform}{rating.via && ` · ${copy.via} ${rating.via}`}</a>
+            {' · '}{copy.sourceChecked} <time datetime={rating.checked}>{rating.checked}</time>
+          </p>
+        </div>
+      )}
       <a href={map}>{copy.reviewLink}</a>
     </section>
     <section class="section container">

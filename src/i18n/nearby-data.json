@@ -39,7 +39,7 @@
     "name": {
       "ms": "Tokong Tua Pek Kong Sibu",
       "en": "Sibu Tua Pek Kong Temple",
-      "zh": "诗巫大伯公庙"
+      "zh": "诗巫永安亭大伯公庙"
     },
     "experience": {
       "ms": "Mulakan di halaman tokong dan lihat pagoda tujuh tingkat di sisi sungai. Beri laluan kepada orang yang bersembahyang.",
@@ -55,7 +55,7 @@
     "name": {
       "ms": "Taman Chiang Chuan",
       "en": "Chiang Chuan Garden",
-      "zh": "诗巫蒋泉园"
+      "zh": "诗巫漳泉园"
     },
     "experience": {
       "ms": "Berhenti di pintu taman untuk melihat reka landskap, kemudian ikut laluan bagi melihat hiasan taman dari dekat.",
@@ -145,7 +145,7 @@
   },
   {
     "slug": "sibu-civic-centre-heritage-museum",
-    "source": "https://www.visitsibu.com/sibu-civic-centre-heritage-museum/",
+    "source": "https://www.theborneopost.com/2026/12/09/sibu-civic-centre-set-to-reopen-by-june-2028/",
     "photo": "https://www.visitsibu.com/wp-content/uploads/2012/09/sibu-civic-centre.jpg",
     "query": "Sibu Civic Centre Heritage Museum, Sibu, Sarawak",
     "name": {
@@ -154,9 +154,9 @@
       "zh": "诗巫民众会堂文物馆"
     },
     "experience": {
-      "ms": "Tuju Pusat Sivik dan semak akses pameran sebelum bertolak. Muzium ini berada di lokasi berasingan daripada Pusat Warisan di tengah bandar.",
-      "en": "Navigate to the Civic Centre and check exhibit access before going. The museum is a separate destination from the downtown Heritage Centre.",
-      "zh": "导航到诗巫民众会堂，出发前查看展览开放安排。文物馆与市中心的文化遗产中心是两个地点。"
+      "ms": "Pusat Sivik ditutup untuk kerja pengubahsuaian. Pembukaan semula pusat ini disasarkan pada Jun 2028. Untuk pameran sejarah bandar sekarang, kunjungi Pusat Warisan Sibu di pusat bandar.",
+      "en": "The Civic Centre is closed for renovation, with reopening targeted for June 2028. For a museum visit now, head to the separate Sibu Heritage Centre downtown.",
+      "zh": "民众会堂因翻修暂停开放，预计于2028年6月重新开放。近期想看诗巫历史展览，可去市中心的诗巫文化遗产中心。"
     }
   },
   {
@@ -273,18 +273,18 @@
   },
   {
     "slug": "hin-hua-memorial-garden",
-    "source": "https://commons.wikimedia.org/wiki/File:Hin_Hua_Memorial_Garden%2C_Sibu.jpg",
+    "source": "https://ukas.sarawak.gov.my/web/subpage/news_view/38334",
     "photo": "https://commons.wikimedia.org/wiki/File:Hin_Hua_Memorial_Garden%2C_Sibu.jpg",
-    "query": "Hin Hua Memorial Garden Sibu, Sibu, Sarawak",
+    "query": "Taman Memorial Hin Hua, Jalan Teku Barat 1, Sibu, Sarawak",
     "name": {
       "ms": "Taman Memorial Hin Hua Sibu",
       "en": "Hin Hua Memorial Garden Sibu",
       "zh": "诗巫兴化纪念园"
     },
     "experience": {
-      "ms": "Berjalan ke binaan peringatan dan baca inskripsi mengenai komuniti Hin Hua. Jadualkan taman ini sebagai persinggahan tersendiri daripada Taman Memorial Ku Tien.",
-      "en": "Walk to the memorial features and read the inscriptions about the Hin Hua community. Keep this garden as a separate stop from the Ku Tien Memorial Garden.",
-      "zh": "沿园路走到纪念设施，读碑刻了解兴化社群的历史。兴化园和古田纪念公园可安排为两站。"
+      "ms": "Kunjungi taman di lokasi baharunya di Jalan Teku Barat 1. Taman ini memperingati sumbangan komuniti Hin Hua kepada pembangunan Sibu.",
+      "en": "Visit the garden at its new site on Jalan Teku Barat 1. It commemorates the Hin Hua community’s contributions to the development of Sibu.",
+      "zh": "兴化纪念园已迁至 Jalan Teku Barat 1。新园纪念兴化社群对诗巫发展的贡献。"
     }
   },
   {
@@ -471,7 +471,7 @@
     "name": {
       "ms": "Gereja Methodist Masland Sibu",
       "en": "Masland Methodist Church Sibu",
-      "zh": "诗巫卫理公会新福源堂"
+      "zh": "诗巫卫理公会福源堂"
     },
     "experience": {
       "ms": "Lihat muka hadapan gereja dari Jalan Pulau, kemudian cari tempat awam untuk mengambil gambar dari sudut lebih luas. Semak jadual gereja jika mahu menyertai ibadat.",
