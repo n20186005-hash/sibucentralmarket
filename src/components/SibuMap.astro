@@ -1,0 +1,85 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import {localePath, type Locale} from '@/i18n/config';
+import {SITE} from '@/consts';
+import copy from '@/i18n/sibu-map.json';
+import places from '@/i18n/nearby-data.json';
+interface Props {locale: Locale}
+const {locale} = Astro.props;
+const t = copy.map(row => row[{ms:0,en:1,zh:2}[locale]]);
+const colors = ['#963f25','#266243','#155981','#7c4c0b','#693e79'];
+const routes = [
+  ['sibu-heritage-centre','masland-methodist-church','tua-pek-kong-temple'],
+  ['', 'bukit-lima-nature-reserve','permai-lake-garden'],
+  ['', 'sibu-express-boat-terminal','rejang-esplanade-sibu-waterfront'],
+  ['sibu-gateway','lins-swan-garden','permai-lake-garden'],
+  ['', 'sibu-heritage-centre','bawang-assan-longhouses'],
+];
+---
+<BaseLayout locale={locale} title={t[0]} description={t[1]} canonical="/sibu-travel-map/">
+<article id="hero">
+  <h1 class="font-display">{t[0]}</h1>
+  <p>{t[2]}</p>
+  <div class="atlas">
+    <figure>
+      <figcaption>{t[4]}</figcaption>
+      <svg viewBox="0 0 270 415" role="img" aria-label={t[4]} width="270" height="415">
+        {routes.map((_,i) => (
+          <g transform={'translate(0 '+(i*83)+')'} fill={colors[i]}>
+            <text x="10" y="19" font-weight="700">{i+1} · {t[5+i]}</text>
+            <path d="M45 42 Q90 23 135 42 T225 42" fill="none" stroke={colors[i]} stroke-width="2.5" stroke-dasharray="5 4"/>
+            {t[10+i].split(',').map((label,j)=>(
+              <g transform={'translate('+(45+j*90)+' 0)'}>
+                <circle cy="42" r="6" stroke="white" stroke-width="2"/>
+                <text text-anchor="middle" y="72">{label}</text>
+              </g>
+            ))}
+          </g>
+        ))}
+      </svg>
+    </figure>
+    <div class="key">
+      <a class="market" href={SITE.mapsUrl}>{t[46]} ↗</a>
+      {routes.map((_,i)=><a href={'#r'+i} style={{color:colors[i]}}>{i+1} · {t[5+i]} ↓</a>)}
+    </div>
+  </div>
+  {routes.map((route,i)=>(
+    <section id={'r'+i} style={{borderColor:colors[i]}}>
+      <h2 style={{color:colors[i]}}>{i+1} · {t[5+i]}</h2>
+      <p>{t[15+i]}</p>
+      <ol>
+        {route.map((slug,j)=>(
+          <li>
+            <a href={localePath(locale,slug ? '/nearby/'+slug+'/' : '/')}>{j+1}. {slug ? places.find(p=>p.slug===slug)!.name[locale] : t[3]}</a>
+            <p>{t[20+i*3+j]}</p>
+          </li>
+        ))}
+      </ol>
+      {i===1 && <a href="https://sfc.sarawak.gov.my/web/subpage/webpage_view/71">{t[48]} ↗</a>}
+      {i===4 && <a href="https://mtcp.sarawak.gov.my/web/subpage/webpage_view/124">{t[47]} ↗</a>}
+    </section>
+  ))}
+  <section><h2>{t[35]}</h2><p>{t[36]}</p></section>
+  <section><h2>{t[37]}</h2>
+    {[38,40,42,44].map(k=><div><h3>{t[k]}</h3><p>{t[k+1]}</p></div>)}
+  </section>
+</article>
+</BaseLayout>
+<style>
+article{width:min(100% - 32px,960px);margin:2rem auto 4rem;color:#173e3e;line-height:1.7;overflow-wrap:anywhere}
+h1,h2,h3,a{font-weight:700;line-height:1.3}
+h1{font-size:clamp(1.8rem,4vw,3.2rem);max-width:26ch}
+h2{font-size:1.55rem} h3{margin-top:1.3rem}
+p{margin:.7rem 0} section{border-top:3px solid #adc7c3;margin-top:2rem;padding-top:1.2rem;scroll-margin-top:8rem}
+.atlas,ol,.key{display:grid;gap:1rem;align-items:center}
+.atlas{margin-top:1.5rem}
+figure,li,.key a{background:#f5f4ec;border-radius:16px}
+figure{padding:8px;text-align:center} figcaption{padding:.5rem;font-weight:bold}
+svg{width:100%;height:auto;max-width:360px;margin:auto;display:block;font:14px Arial,sans-serif}
+a{display:flex;align-items:center;min-height:50px;text-decoration:underline;text-underline-offset:4px;color:#115955;scroll-margin-top:8rem}
+a:focus-visible{outline:3px solid #ac490b;outline-offset:2px}
+.key a{padding:.6rem 1rem;background:white;border:1px solid currentColor}
+.key .market{background:#154949;color:white}
+li{padding:1rem;align-self:stretch}
+@media(min-width:760px){.atlas{grid-template-columns:1fr 1fr;gap:2rem}ol{grid-template-columns:repeat(3,1fr)}}
+</style>

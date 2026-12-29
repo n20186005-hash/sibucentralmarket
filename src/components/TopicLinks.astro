@@ -12,12 +12,18 @@ const heading: Record<Locale, string> = {
   en: 'Topic Guides',
   zh: '专题指南',
 };
+import mapCopy from '@/i18n/sibu-map.json';
+const language = {ms:0,en:1,zh:2}[locale];
 const items = TOPIC_IDS;
 ---
 
 <section class="section container topic-links-section">
   <h2 class="section-title">{heading[locale]}</h2>
   <div class="card-grid">
+    <a class="card topic-link" href={localePath(locale, '/sibu-travel-map/')}>
+      <p class="card-title">{mapCopy[0][language]}</p>
+      <p class="card-text">{mapCopy[1][language]}</p>
+    </a>
     {
       items.map((id) => (
         <a class="card topic-link" href={localePath(locale, `/${TOPIC_SLUGS[id]}`)}>
