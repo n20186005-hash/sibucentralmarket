@@ -55,6 +55,14 @@ const routes = [
           </li>
         ))}
       </ol>
+      {i===0 && (
+        <aside>
+          <h3>{t[49]}</h3>
+          <p>{t[50]}</p>
+          <p id="hotel-terms">{t[51]}</p>
+          <a class="hotel" aria-describedby="hotel-terms" rel="sponsored" href="https://www.trip.com/hotels/sibu-hotel-detail-699190/premier-hotel/?Allianceid=7974128&amp;SID=339400531&amp;trip_sub1=&amp;trip_sub3=D22874021">{t[52]} ↗</a>
+        </aside>
+      )}
       {i===1 && <a href="https://sfc.sarawak.gov.my/web/subpage/webpage_view/71">{t[48]} ↗</a>}
       {i===4 && <a href="https://mtcp.sarawak.gov.my/web/subpage/webpage_view/124">{t[47]} ↗</a>}
     </section>
@@ -80,6 +88,9 @@ a{display:flex;align-items:center;min-height:50px;text-decoration:underline;text
 a:focus-visible{outline:3px solid #ac490b;outline-offset:2px}
 .key a{padding:.6rem 1rem;background:white;border:1px solid currentColor}
 .key .market{background:#154949;color:white}
+.hotel{box-sizing:border-box;width:100%;min-height:64px;padding:.75rem 1rem;justify-content:center;text-align:center;background:#154949;color:white;border-radius:12px;font-size:18px}
+.hotel:hover{background:#0c3737}
+@media(min-width:760px){.hotel{width:320px}}
 li{padding:1rem;align-self:stretch}
 @media(min-width:760px){.atlas{grid-template-columns:1fr 1fr;gap:2rem}ol{grid-template-columns:repeat(3,1fr)}}
 </style>
